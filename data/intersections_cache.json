@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T01:10:17Z",
+  "generated_at": "2026-11-21T01:54:44Z",
   "source": "https://chgk.stalnuhhin.ee/api/tours.php",
   "base_url": "https://api.rating.chgk.info",
   "seed_count": 267,
@@ -629,7 +629,9 @@
     "14306": [
       14305
     ],
-    "14308": [],
+    "14308": [
+      14307
+    ],
     "14310": [
       14309
     ],
