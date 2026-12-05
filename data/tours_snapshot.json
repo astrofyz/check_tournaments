@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-28T03:01:15Z",
+  "generated_at": "2026-12-05T02:43:59Z",
   "source": "https://chgk.stalnuhhin.ee/api/tours.php",
-  "tour_count": 362,
+  "tour_count": 385,
   "tours": [
+    {
+      "id": 7954,
+      "name": "Кубок Чернобаевки",
+      "longName": "I Открытый Кубок Чернобаевки по \"Что? Где? Когда?\"",
+      "dateStart": "2026-12-31T11:00:00+00:00",
+      "dateEnd": "2027-03-31T10:00:00+00:00",
+      "difficultyForecast": 2.5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 7533,
+          "name": "Денис",
+          "patronymic": "Андреевич",
+          "surname": "Гончар",
+          "gotQuestionsTag": 26
+        }
+      ]
+    },
     {
       "id": 11041,
       "name": "Простой синхрон Кудрявцева",
@@ -129,8 +151,8 @@
       "id": 13255,
       "name": "1926",
       "longName": "Синхронный турнир «1926», посвящённый рубежу XIX и XX веков",
-      "dateStart": "2026-12-19T09:00:00+00:00",
-      "dateEnd": "2026-12-26T09:00:00+00:00",
+      "dateStart": "2026-12-12T09:00:00+00:00",
+      "dateEnd": "2026-12-19T09:00:00+00:00",
       "difficultyForecast": 4,
       "type": {
         "id": 3,
@@ -189,6 +211,7 @@
       "longName": "Открытый всеобщий синхронный чемпионат. Сезон 2026/2027. 2 этап",
       "dateStart": "2026-12-15T21:00:00+00:00",
       "dateEnd": "2026-12-21T04:59:00+00:00",
+      "difficultyForecast": 4.5,
       "type": {
         "id": 8,
         "name": "Асинхрон",
@@ -315,6 +338,42 @@
         "id": 3,
         "name": "Синхрон",
         "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 40939,
+          "name": "Андрей",
+          "patronymic": "Сергеевич",
+          "surname": "Скиренко",
+          "gotQuestionsTag": 109
+        },
+        {
+          "id": 56814,
+          "name": "Дмитрий",
+          "patronymic": "Александрович",
+          "surname": "Пономарёв",
+          "gotQuestionsTag": 471
+        },
+        {
+          "id": 145557,
+          "name": "Алексей",
+          "patronymic": "Николаевич",
+          "surname": "Кураев",
+          "gotQuestionsTag": 12305
+        }
+      ]
+    },
+    {
+      "id": 13359,
+      "name": "ОВСЧ 2026/2027. 4 этап",
+      "longName": "Открытый всеобщий синхронный чемпионат. Сезон 2026/2027. 4 этап",
+      "dateStart": "2027-03-23T21:00:00+00:00",
+      "dateEnd": "2027-03-29T04:59:00+00:00",
+      "difficultyForecast": 4.5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
       },
       "editors": [
         {
@@ -485,42 +544,6 @@
       ]
     },
     {
-      "id": 13415,
-      "name": "Бесконечные Земли: том LXVI (асинхрон и онлайн)",
-      "longName": "Бесконечные Земли: том LXVI (асинхрон и онлайн)",
-      "dateStart": "2026-10-24T09:00:00+00:00",
-      "dateEnd": "2026-11-24T20:55:00+00:00",
-      "difficultyForecast": 5,
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 19541,
-          "name": "Михаил",
-          "patronymic": "Леонидович",
-          "surname": "Малкин",
-          "gotQuestionsTag": 83
-        },
-        {
-          "id": 29973,
-          "name": "Павел",
-          "patronymic": "Викторович",
-          "surname": "Солахян",
-          "gotQuestionsTag": 268
-        },
-        {
-          "id": 87637,
-          "name": "Антон",
-          "patronymic": "Владимирович",
-          "surname": "Саксонов",
-          "gotQuestionsTag": 105
-        }
-      ]
-    },
-    {
       "id": 13419,
       "name": "Кубок Бесконечности: третий этап (асинхрон и онлайн)",
       "longName": "Кубок Бесконечности: третий этап. Камень Пространства (асинхрон и онлайн)",
@@ -560,49 +583,6 @@
           "patronymic": "Сергеевич",
           "surname": "Савочкин",
           "gotQuestionsTag": 11646
-        }
-      ]
-    },
-    {
-      "id": 13420,
-      "name": "Островок Бесконечности: ноябрь (синхрон)",
-      "longName": "Островок Бесконечности: ноябрь (синхрон)",
-      "dateStart": "2026-11-14T07:30:00+00:00",
-      "dateEnd": "2026-11-21T07:30:00+00:00",
-      "difficultyForecast": 3.5,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 31493,
-          "name": "Сергей",
-          "patronymic": "Александрович",
-          "surname": "Терентьев",
-          "gotQuestionsTag": 6
-        },
-        {
-          "id": 87637,
-          "name": "Антон",
-          "patronymic": "Владимирович",
-          "surname": "Саксонов",
-          "gotQuestionsTag": 105
-        },
-        {
-          "id": 166930,
-          "name": "Илья",
-          "patronymic": "Геннадьевич",
-          "surname": "Фрейдкин",
-          "gotQuestionsTag": 202
-        },
-        {
-          "id": 172823,
-          "name": "Алексей",
-          "patronymic": "Борисович",
-          "surname": "Файнбурд",
-          "gotQuestionsTag": 201
         }
       ]
     },
@@ -1388,18 +1368,18 @@
           "gotQuestionsTag": 66
         },
         {
-          "id": 27009,
-          "name": "Александр",
-          "patronymic": "Олегович",
-          "surname": "Рождествин",
-          "gotQuestionsTag": 97
-        },
-        {
           "id": 27469,
           "name": "Денис",
           "patronymic": "Николаевич",
           "surname": "Рыбачук",
           "gotQuestionsTag": 67
+        },
+        {
+          "id": 46788,
+          "name": "Александр",
+          "patronymic": "Владимирович",
+          "surname": "Мерзликин",
+          "gotQuestionsTag": 365
         },
         {
           "id": 70750,
@@ -1525,49 +1505,6 @@
       ]
     },
     {
-      "id": 13839,
-      "name": "Звёздная лига лайт. Игра II (с)",
-      "longName": "Звёздная лига лайт. Игра II (синхрон)",
-      "dateStart": "2026-11-14T08:00:00+00:00",
-      "dateEnd": "2026-11-21T08:00:00+00:00",
-      "difficultyForecast": 3.5,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 36255,
-          "name": "Евгения",
-          "patronymic": "Павловна",
-          "surname": "Ширяева",
-          "gotQuestionsTag": 14556
-        },
-        {
-          "id": 136190,
-          "name": "Николай",
-          "patronymic": "Романович",
-          "surname": "Федоренко",
-          "gotQuestionsTag": 13494
-        },
-        {
-          "id": 225958,
-          "name": "Яна",
-          "patronymic": "Геннадьевна",
-          "surname": "Гайдарова",
-          "gotQuestionsTag": 15031
-        },
-        {
-          "id": 238574,
-          "name": "Николай",
-          "patronymic": "Владимирович",
-          "surname": "Быстров",
-          "gotQuestionsTag": 14555
-        }
-      ]
-    },
-    {
       "id": 13840,
       "name": "Звёздная лига лайт. Игра II (а)",
       "longName": "Звёздная лига лайт. Игра II (асинхрон)",
@@ -1649,6 +1586,12 @@
           "name": "Павел",
           "patronymic": "Андреевич",
           "surname": "Мешков"
+        },
+        {
+          "id": 301214,
+          "name": "Лука",
+          "patronymic": "Никитич",
+          "surname": "Черненилов"
         }
       ]
     },
@@ -1691,49 +1634,12 @@
           "name": "Павел",
           "patronymic": "Андреевич",
           "surname": "Мешков"
-        }
-      ]
-    },
-    {
-      "id": 13890,
-      "name": "B-52: S04E02 (асинхрон)",
-      "longName": "Серия B-52: сезон 04, эпизод 02 (асинхрон)",
-      "dateStart": "2026-10-28T07:00:00+00:00",
-      "dateEnd": "2026-11-25T07:00:00+00:00",
-      "difficultyForecast": 2,
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 18189,
-          "name": "Марк",
-          "patronymic": "Романович",
-          "surname": "Ленивкер",
-          "gotQuestionsTag": 307
         },
         {
-          "id": 23487,
-          "name": "Илья",
-          "patronymic": "Владимирович",
-          "surname": "Онскуль",
-          "gotQuestionsTag": 388
-        },
-        {
-          "id": 37584,
-          "name": "Иван",
-          "patronymic": "Андреевич",
-          "surname": "Ерёмин",
-          "gotQuestionsTag": 264
-        },
-        {
-          "id": 192950,
-          "name": "Михаил",
-          "patronymic": "Геннадьевич",
-          "surname": "Богданов",
-          "gotQuestionsTag": 548
+          "id": 301214,
+          "name": "Лука",
+          "patronymic": "Никитич",
+          "surname": "Черненилов"
         }
       ]
     },
@@ -1906,42 +1812,6 @@
           "patronymic": "Дмитриевич",
           "surname": "Красковский",
           "gotQuestionsTag": 12487
-        }
-      ]
-    },
-    {
-      "id": 13899,
-      "name": "B-52: S04E07 (синхрон)",
-      "longName": "Серия B-52: сезон 04, эпизод 07 (синхрон)",
-      "dateStart": "2026-11-17T07:00:00+00:00",
-      "dateEnd": "2026-11-24T07:00:00+00:00",
-      "difficultyForecast": 2,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 31493,
-          "name": "Сергей",
-          "patronymic": "Александрович",
-          "surname": "Терентьев",
-          "gotQuestionsTag": 6
-        },
-        {
-          "id": 121226,
-          "name": "Павел",
-          "patronymic": "Викторович",
-          "surname": "Парфианович",
-          "gotQuestionsTag": 12332
-        },
-        {
-          "id": 175974,
-          "name": "Филипп",
-          "patronymic": "Анатольевич",
-          "surname": "Тучак",
-          "gotQuestionsTag": 1140
         }
       ]
     },
@@ -2906,6 +2776,42 @@
       ]
     },
     {
+      "id": 13933,
+      "name": "Бесконечные Земли: том LXIX (асинхрон и онлайн)",
+      "longName": "Бесконечные Земли: том LXIX (асинхрон и онлайн)",
+      "dateStart": "2027-02-27T09:00:00+00:00",
+      "dateEnd": "2027-03-31T20:55:00+00:00",
+      "difficultyForecast": 5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 15727,
+          "name": "Александр",
+          "patronymic": "Геннадьевич",
+          "surname": "Коробейников",
+          "gotQuestionsTag": 72
+        },
+        {
+          "id": 43356,
+          "name": "Сергей",
+          "patronymic": "Викторович",
+          "surname": "Васильченко",
+          "gotQuestionsTag": 589
+        },
+        {
+          "id": 87637,
+          "name": "Антон",
+          "patronymic": "Владимирович",
+          "surname": "Саксонов",
+          "gotQuestionsTag": 105
+        }
+      ]
+    },
+    {
       "id": 13934,
       "name": "Островок Бесконечности: седьмой Супервыпуск (синхрон)",
       "longName": "Островок Бесконечности: седьмой Супервыпуск (синхрон)",
@@ -3056,119 +2962,6 @@
       ]
     },
     {
-      "id": 13982,
-      "name": "Крафтверк (синхрон)",
-      "longName": "Крафтверк (синхрон)",
-      "dateStart": "2026-11-14T09:00:00+00:00",
-      "dateEnd": "2026-11-21T09:00:00+00:00",
-      "difficultyForecast": 7,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 2421,
-          "name": "Ася",
-          "patronymic": "Сергеевна",
-          "surname": "Самойлова",
-          "gotQuestionsTag": 343
-        },
-        {
-          "id": 12160,
-          "name": "Михаил",
-          "patronymic": "Андреевич",
-          "surname": "Иванов",
-          "gotQuestionsTag": 40
-        },
-        {
-          "id": 13689,
-          "name": "Дмитрий",
-          "patronymic": "Александрович",
-          "surname": "Карякин",
-          "gotQuestionsTag": 2472
-        },
-        {
-          "id": 16581,
-          "name": "Андрей",
-          "patronymic": "Викторович",
-          "surname": "Кругов",
-          "gotQuestionsTag": 6800
-        },
-        {
-          "id": 25373,
-          "name": "Алексей",
-          "patronymic": "Николаевич",
-          "surname": "Полевой",
-          "gotQuestionsTag": 66
-        },
-        {
-          "id": 27009,
-          "name": "Александр",
-          "patronymic": "Олегович",
-          "surname": "Рождествин",
-          "gotQuestionsTag": 97
-        },
-        {
-          "id": 27469,
-          "name": "Денис",
-          "patronymic": "Николаевич",
-          "surname": "Рыбачук",
-          "gotQuestionsTag": 67
-        },
-        {
-          "id": 27822,
-          "name": "Михаил",
-          "patronymic": "Владимирович",
-          "surname": "Савченков",
-          "gotQuestionsTag": 114
-        },
-        {
-          "id": 31493,
-          "name": "Сергей",
-          "patronymic": "Александрович",
-          "surname": "Терентьев",
-          "gotQuestionsTag": 6
-        },
-        {
-          "id": 33331,
-          "name": "Дарья",
-          "patronymic": "Владимировна",
-          "surname": "Фирсова",
-          "gotQuestionsTag": 393
-        },
-        {
-          "id": 38047,
-          "name": "Олег",
-          "patronymic": "Сергеевич",
-          "surname": "Михеев",
-          "gotQuestionsTag": 172
-        },
-        {
-          "id": 39254,
-          "name": "Артём",
-          "patronymic": "Александрович",
-          "surname": "Колесов",
-          "gotQuestionsTag": 111
-        },
-        {
-          "id": 58939,
-          "name": "Дарья",
-          "patronymic": "Дмитриевна",
-          "surname": "Любинская",
-          "gotQuestionsTag": 12439
-        },
-        {
-          "id": 191086,
-          "name": "Максим",
-          "patronymic": "Алексеевич",
-          "surname": "Еремеев",
-          "gotQuestionsTag": 1919
-        }
-      ]
-    },
-    {
       "id": 13983,
       "name": "Крафтверк (асинхрон)",
       "longName": "Крафтверк (асинхрон)",
@@ -3283,8 +3076,8 @@
     },
     {
       "id": 13984,
-      "name": "Крафтик №9: новогодний (синхрон)",
-      "longName": "Крафтик №9: новогодний (синхрон)",
+      "name": "Крафтик №9: рождественский (синхрон)",
+      "longName": "Крафтик №9: рождественский (синхрон)",
       "dateStart": "2026-12-26T09:00:00+00:00",
       "dateEnd": "2027-01-02T09:00:00+00:00",
       "difficultyForecast": 3.5,
@@ -3342,13 +3135,6 @@
           "patronymic": "Николаевич",
           "surname": "Полевой",
           "gotQuestionsTag": 66
-        },
-        {
-          "id": 27009,
-          "name": "Александр",
-          "patronymic": "Олегович",
-          "surname": "Рождествин",
-          "gotQuestionsTag": 97
         },
         {
           "id": 27469,
@@ -3459,8 +3245,8 @@
     },
     {
       "id": 13985,
-      "name": "Крафтик №9: новогодний (асинхрон)",
-      "longName": "Крафтик №9: новогодний (асинхрон)",
+      "name": "Крафтик №9: рождественский (асинхрон)",
+      "longName": "Крафтик №9: рождественский (асинхрон)",
       "dateStart": "2027-01-02T09:00:00+00:00",
       "dateEnd": "2027-02-02T19:00:00+00:00",
       "difficultyForecast": 3.5,
@@ -3900,6 +3686,42 @@
       ]
     },
     {
+      "id": 13993,
+      "name": "Крафтик №11 (асинхрон)",
+      "longName": "Крафтик №11 (асинхрон)",
+      "dateStart": "2027-02-27T09:00:00+00:00",
+      "dateEnd": "2027-03-30T19:00:00+00:00",
+      "difficultyForecast": 3,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 31493,
+          "name": "Сергей",
+          "patronymic": "Александрович",
+          "surname": "Терентьев",
+          "gotQuestionsTag": 6
+        },
+        {
+          "id": 38047,
+          "name": "Олег",
+          "patronymic": "Сергеевич",
+          "surname": "Михеев",
+          "gotQuestionsTag": 172
+        },
+        {
+          "id": 191086,
+          "name": "Максим",
+          "patronymic": "Алексеевич",
+          "surname": "Еремеев",
+          "gotQuestionsTag": 1919
+        }
+      ]
+    },
+    {
       "id": 13994,
       "name": "Крафтик №12 (синхрон)",
       "longName": "Крафтик №12 (синхрон)",
@@ -3975,49 +3797,6 @@
           "patronymic": "Александрович",
           "surname": "Терентьев",
           "gotQuestionsTag": 6
-        }
-      ]
-    },
-    {
-      "id": 14028,
-      "name": "Серия Premier. Красно-жёлтые дни (асинхрон)",
-      "longName": "Серия Premier. Красно-жёлтые дни (асинхрон)",
-      "dateStart": "2026-10-23T16:00:00+00:00",
-      "dateEnd": "2026-11-23T20:55:00+00:00",
-      "difficultyForecast": 4.5,
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 14868,
-          "name": "Олег",
-          "patronymic": "Анатольевич",
-          "surname": "Кожедуб",
-          "gotQuestionsTag": 387
-        },
-        {
-          "id": 20700,
-          "name": "Максим",
-          "patronymic": "Петрович",
-          "surname": "Мерзляков",
-          "gotQuestionsTag": 267
-        },
-        {
-          "id": 36502,
-          "name": "Сергей",
-          "patronymic": "Александрович",
-          "surname": "Шорин",
-          "gotQuestionsTag": 435
-        },
-        {
-          "id": 37761,
-          "name": "Дмитрий",
-          "patronymic": "Андреевич",
-          "surname": "Сахаров",
-          "gotQuestionsTag": 131
         }
       ]
     },
@@ -4282,7 +4061,7 @@
       "name": "(а) Плюс 3",
       "longName": "Асинхронный турнир \"Архвипелаг: Плюс 3\"",
       "dateStart": "2026-09-26T09:00:00+00:00",
-      "dateEnd": "2026-11-30T21:55:00+00:00",
+      "dateEnd": "2026-12-21T21:55:00+00:00",
       "difficultyForecast": 3,
       "type": {
         "id": 8,
@@ -4332,8 +4111,8 @@
       "id": 14083,
       "name": "Драже-30",
       "longName": "Синхронный турнир «Драже», выпуск 30",
-      "dateStart": "2026-12-05T09:00:00+00:00",
-      "dateEnd": "2026-12-12T09:00:00+00:00",
+      "dateStart": "2026-12-05T12:00:00+00:00",
+      "dateEnd": "2026-12-12T12:00:00+00:00",
       "difficultyForecast": 3,
       "type": {
         "id": 3,
@@ -4463,7 +4242,7 @@
       "name": "Борисфен 16: Борщагівка українською",
       "longName": "Борисфен 16: Борщагівка українською",
       "dateStart": "2026-10-06T15:00:00+00:00",
-      "dateEnd": "2026-11-29T18:00:00+00:00",
+      "dateEnd": "2026-12-06T20:00:00+00:00",
       "difficultyForecast": 3.5,
       "type": {
         "id": 8,
@@ -4499,7 +4278,7 @@
       "name": "Борисфен 16: Борщаговка (а/о)",
       "longName": "Борисфен 16: Борщаговка (асинхрон / онлайн)",
       "dateStart": "2026-10-06T15:00:00+00:00",
-      "dateEnd": "2026-11-29T18:00:00+00:00",
+      "dateEnd": "2026-12-06T20:00:00+00:00",
       "difficultyForecast": 3.5,
       "type": {
         "id": 8,
@@ -4588,6 +4367,28 @@
       "dateStart": "2027-02-28T10:00:00+00:00",
       "dateEnd": "2027-03-07T10:00:00+00:00",
       "difficultyForecast": 3.5,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 16799,
+          "name": "Александр",
+          "patronymic": "Александрович",
+          "surname": "Кудрявцев",
+          "gotQuestionsTag": 47
+        }
+      ]
+    },
+    {
+      "id": 14102,
+      "name": "Синхрон Кудрявцева (2)",
+      "longName": "Синхрон Кудрявцева (2)",
+      "dateStart": "2027-03-21T09:00:00+00:00",
+      "dateEnd": "2027-03-28T09:00:00+00:00",
+      "difficultyForecast": 5,
       "type": {
         "id": 3,
         "name": "Синхрон",
@@ -5205,8 +5006,8 @@
       "id": 14140,
       "name": "Зеркало Балканфеста. Марафонцы бегут круг почёта",
       "longName": "Зеркало второго дня фестиваля \"Балканфест - 2026\". Марафонцы бегут круг почёта",
-      "dateStart": "2026-11-28T09:00:00+00:00",
-      "dateEnd": "2026-12-05T09:00:00+00:00",
+      "dateStart": "2026-11-29T05:00:00+00:00",
+      "dateEnd": "2026-12-06T05:00:00+00:00",
       "difficultyForecast": 5,
       "type": {
         "id": 3,
@@ -5299,6 +5100,56 @@
         "id": 3,
         "name": "Синхрон",
         "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 10509,
+          "name": "Александр",
+          "patronymic": "Константинович",
+          "surname": "Ермишкин",
+          "gotQuestionsTag": 1358
+        },
+        {
+          "id": 96330,
+          "name": "Наталья",
+          "patronymic": "Александровна",
+          "surname": "Комар",
+          "gotQuestionsTag": 354
+        },
+        {
+          "id": 107043,
+          "name": "Григорий",
+          "patronymic": "Александрович",
+          "surname": "Зырянов",
+          "gotQuestionsTag": 651
+        },
+        {
+          "id": 116713,
+          "name": "Ольга",
+          "patronymic": "Владимировна",
+          "surname": "Сарницкая",
+          "gotQuestionsTag": 355
+        },
+        {
+          "id": 217603,
+          "name": "Андрей",
+          "patronymic": "Игоревич",
+          "surname": "Ярусов",
+          "gotQuestionsTag": 13392
+        }
+      ]
+    },
+    {
+      "id": 14174,
+      "name": "ШЧР: осталось 2 месяца (асинхрон и онлайн)",
+      "longName": "ШЧР: осталось 2 месяца (асинхрон и онлайн)",
+      "dateStart": "2027-03-08T23:00:00+00:00",
+      "dateEnd": "2027-03-30T19:00:00+00:00",
+      "difficultyForecast": 1.5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
       },
       "editors": [
         {
@@ -5460,12 +5311,12 @@
       ]
     },
     {
-      "id": 14183,
-      "name": "Zhodino Major 2026",
-      "longName": "Республиканский турнир \"Zhodino Major 2026\"",
-      "dateStart": "2026-11-21T09:00:00+00:00",
-      "dateEnd": "2026-11-22T17:00:00+00:00",
-      "difficultyForecast": 4.5,
+      "id": 14185,
+      "name": "Чемпионат Беларуси",
+      "longName": "XXXII Чемпионат Республики Беларусь по спортивному «Что? Где? Когда?» – 2027",
+      "dateStart": "2027-04-03T09:00:00+00:00",
+      "dateEnd": "2027-04-04T12:00:00+00:00",
+      "difficultyForecast": 5.5,
       "type": {
         "id": 2,
         "name": "Обычный",
@@ -5473,25 +5324,32 @@
       },
       "editors": [
         {
-          "id": 18305,
-          "name": "Евгений",
-          "patronymic": "Игоревич",
-          "surname": "Лешкович",
-          "gotQuestionsTag": 15
+          "id": 10509,
+          "name": "Александр",
+          "patronymic": "Константинович",
+          "surname": "Ермишкин",
+          "gotQuestionsTag": 1358
         },
         {
-          "id": 66189,
-          "name": "Дмитрий",
-          "patronymic": "Анатольевич",
-          "surname": "Буценец",
-          "gotQuestionsTag": 454
+          "id": 35339,
+          "name": "Леван",
+          "patronymic": "Сергеевич",
+          "surname": "Чхеидзе",
+          "gotQuestionsTag": 485
         },
         {
-          "id": 81696,
-          "name": "Ренат",
-          "patronymic": "Фирузович",
-          "surname": "Рустамов",
-          "gotQuestionsTag": 2398
+          "id": 36035,
+          "name": "Алексей",
+          "patronymic": "Владимирович",
+          "surname": "Шередега",
+          "gotQuestionsTag": 106
+        },
+        {
+          "id": 39254,
+          "name": "Артём",
+          "patronymic": "Александрович",
+          "surname": "Колесов",
+          "gotQuestionsTag": 111
         },
         {
           "id": 90996,
@@ -5501,36 +5359,18 @@
           "gotQuestionsTag": 213
         },
         {
-          "id": 101916,
-          "name": "Константин",
-          "patronymic": "Александрович",
-          "surname": "Насковец"
+          "id": 136310,
+          "name": "Антон",
+          "patronymic": "Анатольевич",
+          "surname": "Карпиевич",
+          "gotQuestionsTag": 12255
         },
         {
-          "id": 113508,
-          "name": "Юлия",
-          "patronymic": "Дмитриевна",
-          "surname": "Шилкина"
-        },
-        {
-          "id": 121226,
-          "name": "Павел",
-          "patronymic": "Викторович",
-          "surname": "Парфианович",
-          "gotQuestionsTag": 12332
-        },
-        {
-          "id": 135512,
-          "name": "Михаил",
-          "patronymic": "Викторович",
-          "surname": "Наталевич",
-          "gotQuestionsTag": 12402
-        },
-        {
-          "id": 202030,
-          "name": "Полина",
-          "patronymic": "Дмитриевна",
-          "surname": "Гриб"
+          "id": 238962,
+          "name": "Максим",
+          "patronymic": "Дмитриевич",
+          "surname": "Круглов",
+          "gotQuestionsTag": 12185
         }
       ]
     },
@@ -5633,11 +5473,17 @@
       },
       "editors": [
         {
-          "id": 36255,
-          "name": "Евгения",
-          "patronymic": "Павловна",
-          "surname": "Ширяева",
-          "gotQuestionsTag": 14556
+          "id": 2077,
+          "name": "Алексей",
+          "patronymic": "Игоревич",
+          "surname": "Баев"
+        },
+        {
+          "id": 135968,
+          "name": "Денис",
+          "patronymic": "Александрович",
+          "surname": "Потехин",
+          "gotQuestionsTag": 73
         },
         {
           "id": 136190,
@@ -5645,13 +5491,6 @@
           "patronymic": "Романович",
           "surname": "Федоренко",
           "gotQuestionsTag": 13494
-        },
-        {
-          "id": 238574,
-          "name": "Николай",
-          "patronymic": "Владимирович",
-          "surname": "Быстров",
-          "gotQuestionsTag": 14555
         }
       ]
     },
@@ -5669,11 +5508,17 @@
       },
       "editors": [
         {
-          "id": 36255,
-          "name": "Евгения",
-          "patronymic": "Павловна",
-          "surname": "Ширяева",
-          "gotQuestionsTag": 14556
+          "id": 2077,
+          "name": "Алексей",
+          "patronymic": "Игоревич",
+          "surname": "Баев"
+        },
+        {
+          "id": 135968,
+          "name": "Денис",
+          "patronymic": "Александрович",
+          "surname": "Потехин",
+          "gotQuestionsTag": 73
         },
         {
           "id": 136190,
@@ -5681,13 +5526,6 @@
           "patronymic": "Романович",
           "surname": "Федоренко",
           "gotQuestionsTag": 13494
-        },
-        {
-          "id": 238574,
-          "name": "Николай",
-          "patronymic": "Владимирович",
-          "surname": "Быстров",
-          "gotQuestionsTag": 14555
         }
       ]
     },
@@ -6014,35 +5852,6 @@
       ]
     },
     {
-      "id": 14217,
-      "name": "Зялёны зубрык (чёрное 18+)",
-      "longName": "Чёрный синхрон «Зялёны зубрык»",
-      "dateStart": "2026-11-14T09:00:00+00:00",
-      "dateEnd": "2026-11-21T09:00:00+00:00",
-      "difficultyForecast": 4,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 82347,
-          "name": "Александр",
-          "patronymic": "Александрович",
-          "surname": "Середа",
-          "gotQuestionsTag": 212
-        },
-        {
-          "id": 145593,
-          "name": "Вагиф",
-          "patronymic": "Валехович",
-          "surname": "Мирзоев",
-          "gotQuestionsTag": 11717
-        }
-      ]
-    },
-    {
       "id": 14218,
       "name": "Зялёны зубрык (чёрное 18+)",
       "longName": "Чёрный асинхрон «Зялёны зубрык»",
@@ -6104,42 +5913,6 @@
           "patronymic": "Сергеевич",
           "surname": "Филатов",
           "gotQuestionsTag": 12427
-        }
-      ]
-    },
-    {
-      "id": 14225,
-      "name": "Helvetia Cup: Longines (асинхрон и онлайн)",
-      "longName": "Helvetia Cup: Longines (асинхрон и онлайн)",
-      "dateStart": "2026-10-11T12:00:00+00:00",
-      "dateEnd": "2026-11-22T13:00:00+00:00",
-      "difficultyForecast": 5,
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 10509,
-          "name": "Александр",
-          "patronymic": "Константинович",
-          "surname": "Ермишкин",
-          "gotQuestionsTag": 1358
-        },
-        {
-          "id": 13638,
-          "name": "Михаил",
-          "patronymic": "Анатольевич",
-          "surname": "Карпук",
-          "gotQuestionsTag": 416
-        },
-        {
-          "id": 23740,
-          "name": "Владимир",
-          "patronymic": "Сергеевич",
-          "surname": "Островский",
-          "gotQuestionsTag": 112
         }
       ]
     },
@@ -6611,7 +6384,7 @@
     {
       "id": 14244,
       "name": "Квартирник",
-      "longName": "Синхронный турнир посвящённый музыке «Квартирник»",
+      "longName": "Синхронный турнир на музыкальную тематику   «Квартирник»",
       "dateStart": "2027-01-03T09:00:00+00:00",
       "dateEnd": "2027-01-10T09:00:00+00:00",
       "difficultyForecast": 4,
@@ -6667,7 +6440,7 @@
     {
       "id": 14245,
       "name": "Квартирник (асинхрон/онлайн)",
-      "longName": "Асинхронный турнир посвящённый музыке «Квартирник»",
+      "longName": "Асинхронный турнир на музыкальную тематику   «Квартирник»",
       "dateStart": "2027-01-11T09:00:00+00:00",
       "dateEnd": "2027-02-28T09:00:00+00:00",
       "difficultyForecast": 4,
@@ -6783,7 +6556,7 @@
       "name": "ЧерноСлив-2 (18+) (асинхрон/онлайн)",
       "longName": "Асинхронный турнир \"ЧерноСлив-2\" (18+)",
       "dateStart": "2026-10-10T11:00:00+00:00",
-      "dateEnd": "2026-11-29T11:00:00+00:00",
+      "dateEnd": "2026-12-06T11:00:00+00:00",
       "difficultyForecast": 3.8,
       "type": {
         "id": 8,
@@ -6908,6 +6681,42 @@
       ]
     },
     {
+      "id": 14269,
+      "name": "Звёздная лига лайт. Игра IV (с)",
+      "longName": "Синхронный турнир \"Звёздная лига лайт. Игра IV\"",
+      "dateStart": "2027-03-27T08:00:00+00:00",
+      "dateEnd": "2027-04-03T08:00:00+00:00",
+      "difficultyForecast": 3,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 36255,
+          "name": "Евгения",
+          "patronymic": "Павловна",
+          "surname": "Ширяева",
+          "gotQuestionsTag": 14556
+        },
+        {
+          "id": 136190,
+          "name": "Николай",
+          "patronymic": "Романович",
+          "surname": "Федоренко",
+          "gotQuestionsTag": 13494
+        },
+        {
+          "id": 238574,
+          "name": "Николай",
+          "patronymic": "Владимирович",
+          "surname": "Быстров",
+          "gotQuestionsTag": 14555
+        }
+      ]
+    },
+    {
       "id": 14276,
       "name": "Отпуск в сентябре-2 (асинхрон)",
       "longName": "Отпуск в сентябре-2 (асинхрон)",
@@ -6983,7 +6792,7 @@
       "name": "Бужский Гард-12 / Бузький Гард-12 (асинхрон/онлайн)",
       "longName": "Бужский Гард-12 / Бузький Гард-12 (асинхрон/онлайн)",
       "dateStart": "2026-10-29T10:00:00+00:00",
-      "dateEnd": "2026-11-28T09:00:00+00:00",
+      "dateEnd": "2026-12-18T10:00:00+00:00",
       "difficultyForecast": 3,
       "type": {
         "id": 8,
@@ -7018,6 +6827,56 @@
           "patronymic": "Сергеевич",
           "surname": "Рева",
           "gotQuestionsTag": 13859
+        }
+      ]
+    },
+    {
+      "id": 14282,
+      "name": "Журавінавы морс (асинхрон / онлайн)",
+      "longName": "Асинхронный турнир «Журавінавы морс-2»",
+      "dateStart": "2027-02-22T09:00:00+00:00",
+      "dateEnd": "2027-03-31T09:00:00+00:00",
+      "difficultyForecast": 4.5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 9826,
+          "name": "Сергей",
+          "patronymic": "Александрович",
+          "surname": "Дубелевич",
+          "gotQuestionsTag": 284
+        },
+        {
+          "id": 10177,
+          "name": "Александр",
+          "patronymic": "Сергеевич",
+          "surname": "Евтушков",
+          "gotQuestionsTag": 438
+        },
+        {
+          "id": 121226,
+          "name": "Павел",
+          "patronymic": "Викторович",
+          "surname": "Парфианович",
+          "gotQuestionsTag": 12332
+        },
+        {
+          "id": 145593,
+          "name": "Вагиф",
+          "patronymic": "Валехович",
+          "surname": "Мирзоев",
+          "gotQuestionsTag": 11717
+        },
+        {
+          "id": 175267,
+          "name": "Дмитрий",
+          "patronymic": "Дмитриевич",
+          "surname": "Красковский",
+          "gotQuestionsTag": 12487
         }
       ]
     },
@@ -7090,42 +6949,6 @@
           "patronymic": "Николаевич",
           "surname": "Клепиков",
           "gotQuestionsTag": 13123
-        }
-      ]
-    },
-    {
-      "id": 14290,
-      "name": "Ам Исраэль Хай",
-      "longName": "Международный благотворительный асинхрон \"Ам Исраэль Хай\"",
-      "dateStart": "2026-10-24T15:45:00+00:00",
-      "dateEnd": "2026-11-24T16:45:00+00:00",
-      "difficultyForecast": 3,
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 13552,
-          "name": "Игаль",
-          "patronymic": "Маркович",
-          "surname": "Карлинский",
-          "gotQuestionsTag": 6018
-        },
-        {
-          "id": 166930,
-          "name": "Илья",
-          "patronymic": "Геннадьевич",
-          "surname": "Фрейдкин",
-          "gotQuestionsTag": 202
-        },
-        {
-          "id": 172823,
-          "name": "Алексей",
-          "patronymic": "Борисович",
-          "surname": "Файнбурд",
-          "gotQuestionsTag": 201
         }
       ]
     },
@@ -7210,42 +7033,6 @@
           "name": "Таисия",
           "patronymic": "Андреевна",
           "surname": "Дабдина"
-        }
-      ]
-    },
-    {
-      "id": 14294,
-      "name": "Пляжне ЩДК на пакеті Шкільний турнір ЛУК етап 1",
-      "longName": "Пляжне ЩДК на пакеті  Шкільний турнір ЛУК 2025-2026 етап 1",
-      "dateStart": "2026-10-06T15:00:00+00:00",
-      "dateEnd": "2026-11-22T20:00:00+00:00",
-      "difficultyForecast": 1.5,
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 5224,
-          "name": "Тарас",
-          "patronymic": "Зиновьевич",
-          "surname": "Вахрив",
-          "gotQuestionsTag": 366
-        },
-        {
-          "id": 46788,
-          "name": "Александр",
-          "patronymic": "Владимирович",
-          "surname": "Мерзликин",
-          "gotQuestionsTag": 365
-        },
-        {
-          "id": 74893,
-          "name": "Костянтын",
-          "patronymic": "Владимирович",
-          "surname": "Каунин",
-          "gotQuestionsTag": 29
         }
       ]
     },
@@ -7352,38 +7139,24 @@
       ]
     },
     {
-      "id": 14303,
-      "name": "Sims To Be: Vol. 26",
-      "longName": "Sims To Be: Vol. 26",
-      "dateStart": "2026-11-14T09:00:00+00:00",
-      "dateEnd": "2026-11-21T09:00:00+00:00",
-      "difficultyForecast": 4.12,
+      "id": 14302,
+      "name": "Простой синхрон Кудрявцева (2): асинхрон и онлайн",
+      "longName": "Простой синхрон Кудрявцева (2): асинхрон и онлайн",
+      "dateStart": "2027-03-07T10:00:00+00:00",
+      "dateEnd": "2027-03-28T20:45:00+00:00",
+      "difficultyForecast": 3.5,
       "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
       },
       "editors": [
         {
-          "id": 36120,
-          "name": "Серафим",
+          "id": 16799,
+          "name": "Александр",
           "patronymic": "Александрович",
-          "surname": "Шибанов",
-          "gotQuestionsTag": 336
-        },
-        {
-          "id": 51715,
-          "name": "Анвар",
-          "patronymic": "Саматович",
-          "surname": "Мухаметкалиев",
-          "gotQuestionsTag": 48
-        },
-        {
-          "id": 65321,
-          "name": "Иван",
-          "patronymic": "Викторович",
-          "surname": "Тетерев",
-          "gotQuestionsTag": 12259
+          "surname": "Кудрявцев",
+          "gotQuestionsTag": 47
         }
       ]
     },
@@ -7391,8 +7164,8 @@
       "id": 14304,
       "name": "Sims To Be: Vol. 27",
       "longName": "Sims To Be: Vol. 27",
-      "dateStart": "2026-12-12T09:00:00+00:00",
-      "dateEnd": "2026-12-19T09:00:00+00:00",
+      "dateStart": "2026-12-12T08:00:00+00:00",
+      "dateEnd": "2026-12-19T08:00:00+00:00",
       "difficultyForecast": 4.12,
       "type": {
         "id": 3,
@@ -7463,42 +7236,6 @@
           "patronymic": "Саматович",
           "surname": "Мухаметкалиев",
           "gotQuestionsTag": 48
-        }
-      ]
-    },
-    {
-      "id": 14307,
-      "name": "Серия Premier. Зима близко",
-      "longName": "Серия Premier. Зима близко",
-      "dateStart": "2026-11-20T16:00:00+00:00",
-      "dateEnd": "2026-11-27T16:00:00+00:00",
-      "difficultyForecast": 4.5,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 15727,
-          "name": "Александр",
-          "patronymic": "Геннадьевич",
-          "surname": "Коробейников",
-          "gotQuestionsTag": 72
-        },
-        {
-          "id": 20700,
-          "name": "Максим",
-          "patronymic": "Петрович",
-          "surname": "Мерзляков",
-          "gotQuestionsTag": 267
-        },
-        {
-          "id": 38047,
-          "name": "Олег",
-          "patronymic": "Сергеевич",
-          "surname": "Михеев",
-          "gotQuestionsTag": 172
         }
       ]
     },
@@ -7827,56 +7564,6 @@
       ]
     },
     {
-      "id": 14321,
-      "name": "Синхрон ЧСША 2026 - II",
-      "longName": "Синхрон XXIX Открытого Чемпионата США. Часть 2",
-      "dateStart": "2026-11-14T17:00:00+00:00",
-      "dateEnd": "2026-11-21T17:00:00+00:00",
-      "difficultyForecast": 4.5,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 3671,
-          "name": "Алексей",
-          "patronymic": "Алексеевич",
-          "surname": "Богословский",
-          "gotQuestionsTag": 68
-        },
-        {
-          "id": 13638,
-          "name": "Михаил",
-          "patronymic": "Анатольевич",
-          "surname": "Карпук",
-          "gotQuestionsTag": 416
-        },
-        {
-          "id": 15727,
-          "name": "Александр",
-          "patronymic": "Геннадьевич",
-          "surname": "Коробейников",
-          "gotQuestionsTag": 72
-        },
-        {
-          "id": 16799,
-          "name": "Александр",
-          "patronymic": "Александрович",
-          "surname": "Кудрявцев",
-          "gotQuestionsTag": 47
-        },
-        {
-          "id": 23723,
-          "name": "Григорий",
-          "patronymic": "Аронович",
-          "surname": "Остров",
-          "gotQuestionsTag": 150
-        }
-      ]
-    },
-    {
       "id": 14322,
       "name": "Асинхрон ЧСША 2026 - I",
       "longName": "Асинхрон XXIX Открытого Чемпионата США. Часть 1",
@@ -8070,34 +7757,6 @@
       ]
     },
     {
-      "id": 14326,
-      "name": "Українська ліга. Етап 6",
-      "longName": "Українська ліга. Сезон 2025-2026. Етап 6",
-      "dateStart": "2026-10-11T10:00:00+00:00",
-      "dateEnd": "2026-11-25T10:00:00+00:00",
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 7420,
-          "name": "Эдуард",
-          "patronymic": "Викторович",
-          "surname": "Голуб",
-          "gotQuestionsTag": 327
-        },
-        {
-          "id": 19468,
-          "name": "Виктория",
-          "patronymic": "Михайловна",
-          "surname": "Маландина",
-          "gotQuestionsTag": 196
-        }
-      ]
-    },
-    {
       "id": 14327,
       "name": "FAST / CUP #0",
       "longName": "Строго синхронный турнир «FAST / CUP #0»",
@@ -8157,49 +7816,6 @@
           "patronymic": "Валентинович",
           "surname": "Бобыльков",
           "gotQuestionsTag": 13242
-        }
-      ]
-    },
-    {
-      "id": 14329,
-      "name": "Memory Fest V. SPB",
-      "longName": "Фестиваль интеллектуальных игр “Memory Fest V. SPB”",
-      "dateStart": "2026-11-29T09:00:00+00:00",
-      "dateEnd": "2026-11-29T16:00:00+00:00",
-      "difficultyForecast": 5,
-      "type": {
-        "id": 2,
-        "name": "Обычный",
-        "shortName": "Т"
-      },
-      "editors": [
-        {
-          "id": 15727,
-          "name": "Александр",
-          "patronymic": "Геннадьевич",
-          "surname": "Коробейников",
-          "gotQuestionsTag": 72
-        },
-        {
-          "id": 36120,
-          "name": "Серафим",
-          "patronymic": "Александрович",
-          "surname": "Шибанов",
-          "gotQuestionsTag": 336
-        },
-        {
-          "id": 37584,
-          "name": "Иван",
-          "patronymic": "Андреевич",
-          "surname": "Ерёмин",
-          "gotQuestionsTag": 264
-        },
-        {
-          "id": 60580,
-          "name": "Вячеслав",
-          "patronymic": "Юрьевич",
-          "surname": "Говорухин",
-          "gotQuestionsTag": 549
         }
       ]
     },
@@ -8495,76 +8111,6 @@
       ]
     },
     {
-      "id": 14344,
-      "name": "Bug M(a)jor III: Первый",
-      "longName": "Асинхронное зеркало первого дня студенческого турнира Bug Major III",
-      "dateStart": "2026-10-24T09:00:00+00:00",
-      "dateEnd": "2026-11-23T09:00:00+00:00",
-      "difficultyForecast": 4.25,
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 2885,
-          "name": "Бауржан",
-          "patronymic": "Нуржанович",
-          "surname": "Бектемиров",
-          "gotQuestionsTag": 444
-        },
-        {
-          "id": 18132,
-          "name": "Николай",
-          "patronymic": "Леонидович",
-          "surname": "Лёгенький",
-          "gotQuestionsTag": 285
-        },
-        {
-          "id": 72211,
-          "name": "Мария",
-          "patronymic": "Владимировна",
-          "surname": "Подрядчикова",
-          "gotQuestionsTag": 5
-        },
-        {
-          "id": 166930,
-          "name": "Илья",
-          "patronymic": "Геннадьевич",
-          "surname": "Фрейдкин",
-          "gotQuestionsTag": 202
-        },
-        {
-          "id": 172823,
-          "name": "Алексей",
-          "patronymic": "Борисович",
-          "surname": "Файнбурд",
-          "gotQuestionsTag": 201
-        },
-        {
-          "id": 220691,
-          "name": "Михаил",
-          "patronymic": "Васильевич",
-          "surname": "Сиротюк",
-          "gotQuestionsTag": 12401
-        },
-        {
-          "id": 220694,
-          "name": "Вячеслав",
-          "patronymic": "Сергеевич",
-          "surname": "Шука",
-          "gotQuestionsTag": 13889
-        },
-        {
-          "id": 227289,
-          "name": "Иван",
-          "patronymic": "Андреевич",
-          "surname": "Дрозд"
-        }
-      ]
-    },
-    {
       "id": 14345,
       "name": "Bug M(a)jor III: Второй",
       "longName": "Асинхронное зеркало второго дня студенческого турнира Bug Major III",
@@ -8625,42 +8171,6 @@
           "patronymic": "Павлович",
           "surname": "Березанский",
           "gotQuestionsTag": 12474
-        }
-      ]
-    },
-    {
-      "id": 14347,
-      "name": "Этонесинхрон",
-      "longName": "Этонесинхрон",
-      "dateStart": "2026-11-20T07:00:00+00:00",
-      "dateEnd": "2026-11-27T07:00:00+00:00",
-      "difficultyForecast": 5,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 8240,
-          "name": "Андрей",
-          "patronymic": "Васильевич",
-          "surname": "Грищук",
-          "gotQuestionsTag": 10070
-        },
-        {
-          "id": 10886,
-          "name": "Алексей",
-          "patronymic": "Андреевич",
-          "surname": "Жидких",
-          "gotQuestionsTag": 203
-        },
-        {
-          "id": 97717,
-          "name": "Константин",
-          "patronymic": "Сергеевич",
-          "surname": "Таточенко",
-          "gotQuestionsTag": 87
         }
       ]
     },
@@ -8798,42 +8308,6 @@
           "patronymic": "Николаевич",
           "surname": "Шинкаренко",
           "gotQuestionsTag": 12354
-        },
-        {
-          "id": 228291,
-          "name": "Тимофей",
-          "patronymic": "Валентинович",
-          "surname": "Бобыльков",
-          "gotQuestionsTag": 13242
-        }
-      ]
-    },
-    {
-      "id": 14354,
-      "name": "Столикий асинхрон",
-      "longName": "7-й синхронный турнир «Столикий синхрон. Лица 19–21» (асинхрон/онлайн)",
-      "dateStart": "2026-10-26T14:00:00+00:00",
-      "dateEnd": "2026-11-26T15:55:00+00:00",
-      "difficultyForecast": 4.5,
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 51751,
-          "name": "Дария",
-          "patronymic": "Сагындыковна",
-          "surname": "Жылкыбаева",
-          "gotQuestionsTag": 2648
-        },
-        {
-          "id": 101861,
-          "name": "Дмитрий",
-          "patronymic": "Михайлович",
-          "surname": "Стальнухин",
-          "gotQuestionsTag": 12102
         },
         {
           "id": 228291,
@@ -9319,6 +8793,56 @@
       ]
     },
     {
+      "id": 14369,
+      "name": "B52: S05E06 (асинхрон)",
+      "longName": "Серия B-52: сезон 05, эпизод 06 (асинхрон)",
+      "dateStart": "2027-03-03T07:00:00+00:00",
+      "dateEnd": "2027-03-31T07:00:00+00:00",
+      "difficultyForecast": 2,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 26640,
+          "name": "Вадим",
+          "patronymic": "Игоревич",
+          "surname": "Раскумандрин",
+          "gotQuestionsTag": 176
+        },
+        {
+          "id": 51715,
+          "name": "Анвар",
+          "patronymic": "Саматович",
+          "surname": "Мухаметкалиев",
+          "gotQuestionsTag": 48
+        },
+        {
+          "id": 117117,
+          "name": "Владислав",
+          "patronymic": "Андреевич",
+          "surname": "Пупшинович",
+          "gotQuestionsTag": 12486
+        },
+        {
+          "id": 120820,
+          "name": "Алексей",
+          "patronymic": "Дмитриевич",
+          "surname": "Анискович",
+          "gotQuestionsTag": 12333
+        },
+        {
+          "id": 175267,
+          "name": "Дмитрий",
+          "patronymic": "Дмитриевич",
+          "surname": "Красковский",
+          "gotQuestionsTag": 12487
+        }
+      ]
+    },
+    {
       "id": 14370,
       "name": "B52: S05E07 (синхрон)",
       "longName": "Серия B-52: сезон 05, эпизод 07 (синхрон)",
@@ -9495,6 +9019,41 @@
           "patronymic": "Андреевич",
           "surname": "Янке",
           "gotQuestionsTag": 12470
+        }
+      ]
+    },
+    {
+      "id": 14380,
+      "name": "B52: S05E12 (синхрон)",
+      "longName": "Серия B-52: сезон 05, эпизод 12 (синхрон)",
+      "dateStart": "2027-03-23T07:00:00+00:00",
+      "dateEnd": "2027-03-30T07:00:00+00:00",
+      "difficultyForecast": 2,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 4414,
+          "name": "Александр",
+          "patronymic": "Михайлович",
+          "surname": "Булавчук",
+          "gotQuestionsTag": 2
+        },
+        {
+          "id": 40939,
+          "name": "Андрей",
+          "patronymic": "Сергеевич",
+          "surname": "Скиренко",
+          "gotQuestionsTag": 109
+        },
+        {
+          "id": 151412,
+          "name": "Денис",
+          "patronymic": "Викторович",
+          "surname": "Быков"
         }
       ]
     },
@@ -9697,11 +9256,61 @@
       },
       "editors": [
         {
+          "id": 20700,
+          "name": "Максим",
+          "patronymic": "Петрович",
+          "surname": "Мерзляков",
+          "gotQuestionsTag": 267
+        },
+        {
           "id": 38047,
           "name": "Олег",
           "patronymic": "Сергеевич",
           "surname": "Михеев",
           "gotQuestionsTag": 172
+        },
+        {
+          "id": 90455,
+          "name": "Сергей",
+          "patronymic": "Сергеевич",
+          "surname": "Никольский",
+          "gotQuestionsTag": 12163
+        }
+      ]
+    },
+    {
+      "id": 14399,
+      "name": "Кубок Гармонии — 65 (синхрон)",
+      "longName": "Кубок Гармонии — 65 (синхрон)",
+      "dateStart": "2027-03-27T09:00:00+00:00",
+      "dateEnd": "2027-04-03T09:00:00+00:00",
+      "difficultyForecast": 5,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 15020,
+          "name": "Дмитрий",
+          "patronymic": "Юрьевич",
+          "surname": "Козуров",
+          "gotQuestionsTag": 6374
+        },
+        {
+          "id": 15727,
+          "name": "Александр",
+          "patronymic": "Геннадьевич",
+          "surname": "Коробейников",
+          "gotQuestionsTag": 72
+        },
+        {
+          "id": 101861,
+          "name": "Дмитрий",
+          "patronymic": "Михайлович",
+          "surname": "Стальнухин",
+          "gotQuestionsTag": 12102
         }
       ]
     },
@@ -9724,49 +9333,6 @@
           "patronymic": "Александрович",
           "surname": "Дубелевич",
           "gotQuestionsTag": 284
-        },
-        {
-          "id": 32004,
-          "name": "Иван",
-          "patronymic": "Александрович",
-          "surname": "Топчий",
-          "gotQuestionsTag": 2425
-        }
-      ]
-    },
-    {
-      "id": 14405,
-      "name": "ОЧЧ. Первая асинхронная дефенестрация",
-      "longName": "Асинхрон первого дня Открытого Чемпионата Чехии",
-      "dateStart": "2026-10-25T01:00:00+00:00",
-      "dateEnd": "2026-11-23T22:00:00+00:00",
-      "difficultyForecast": 5.5,
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 27009,
-          "name": "Александр",
-          "patronymic": "Олегович",
-          "surname": "Рождествин",
-          "gotQuestionsTag": 97
-        },
-        {
-          "id": 116106,
-          "name": "Мария",
-          "patronymic": "Эльчиновна",
-          "surname": "Иванова",
-          "gotQuestionsTag": 330
-        },
-        {
-          "id": 191086,
-          "name": "Максим",
-          "patronymic": "Алексеевич",
-          "surname": "Еремеев",
-          "gotQuestionsTag": 1919
         }
       ]
     },
@@ -9890,7 +9456,7 @@
       "name": "Ночь кошмаров (асинхрон)",
       "longName": "Ночь кошмаров (асинхрон)",
       "dateStart": "2026-10-31T12:00:00+00:00",
-      "dateEnd": "2026-11-29T21:00:00+00:00",
+      "dateEnd": "2026-12-06T21:00:00+00:00",
       "difficultyForecast": 4.5,
       "type": {
         "id": 8,
@@ -10156,8 +9722,8 @@
     },
     {
       "id": 14422,
-      "name": "Перо —2. Зима!",
-      "longName": "Перо —2. Зима!",
+      "name": "Серебряное перо!",
+      "longName": "Серебряное перо!",
       "dateStart": "2026-12-11T09:00:00+00:00",
       "dateEnd": "2026-12-18T09:00:00+00:00",
       "difficultyForecast": 3.4,
@@ -10331,7 +9897,7 @@
       "name": "(а) Плюс 4",
       "longName": "Плюс 4: асинхрон и онлайн",
       "dateStart": "2026-11-29T14:00:00+00:00",
-      "dateEnd": "2026-12-13T21:45:00+00:00",
+      "dateEnd": "2026-12-27T21:45:00+00:00",
       "difficultyForecast": 3.5,
       "type": {
         "id": 8,
@@ -10748,41 +10314,6 @@
       ]
     },
     {
-      "id": 14459,
-      "name": "Лига вузов. II тур (асинхрон и онлайн)",
-      "longName": "Лига вузов. II тур (асинхрон и онлайн)",
-      "dateStart": "2026-10-23T04:00:00+00:00",
-      "dateEnd": "2026-11-22T15:00:00+00:00",
-      "type": {
-        "id": 8,
-        "name": "Асинхрон",
-        "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 100501,
-          "name": "Никита",
-          "patronymic": "Игоревич",
-          "surname": "Шевела",
-          "gotQuestionsTag": 465
-        },
-        {
-          "id": 134506,
-          "name": "Игорь",
-          "patronymic": "Вячеславович",
-          "surname": "Кулешов",
-          "gotQuestionsTag": 1095
-        },
-        {
-          "id": 228291,
-          "name": "Тимофей",
-          "patronymic": "Валентинович",
-          "surname": "Бобыльков",
-          "gotQuestionsTag": 13242
-        }
-      ]
-    },
-    {
       "id": 14460,
       "name": "Радиан: 20+ лет (асинхрон и онлайн)",
       "longName": "Турнир к 20-летию команды «Радиан+». Зеркало Кубка дружбы фестиваля IX Octobearfest (асинхрон и онлайн)",
@@ -10898,7 +10429,7 @@
       "name": "(а) Плюс 3 (укр.)",
       "longName": "Асинхронний турнір \"Архвіпелаг: Плюс 3\"",
       "dateStart": "2026-09-26T09:00:00+00:00",
-      "dateEnd": "2026-11-30T21:55:00+00:00",
+      "dateEnd": "2026-12-21T21:55:00+00:00",
       "difficultyForecast": 3,
       "type": {
         "id": 8,
@@ -10944,49 +10475,6 @@
       ]
     },
     {
-      "id": 14486,
-      "name": "Гостиный двор 2026. Первая ярмарка",
-      "longName": "Синхронный турнир \"Гостиный двор 2026. Первая ярмарка\"",
-      "dateStart": "2026-11-14T09:00:00+00:00",
-      "dateEnd": "2026-11-21T09:00:00+00:00",
-      "difficultyForecast": 5,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 13398,
-          "name": "Денис",
-          "patronymic": "Владимирович",
-          "surname": "Карабанов",
-          "gotQuestionsTag": 572
-        },
-        {
-          "id": 24006,
-          "name": "Дмитрий",
-          "patronymic": "Алексеевич",
-          "surname": "Панайотти",
-          "gotQuestionsTag": 2774
-        },
-        {
-          "id": 26988,
-          "name": "Дмитрий",
-          "patronymic": "Александрович",
-          "surname": "Родионов",
-          "gotQuestionsTag": 308
-        },
-        {
-          "id": 69678,
-          "name": "Сергей",
-          "patronymic": "Георгиевич",
-          "surname": "Вознесенский",
-          "gotQuestionsTag": 2303
-        }
-      ]
-    },
-    {
       "id": 14490,
       "name": "Парадим-2",
       "longName": "Асинхронный турнир \"ПараДим-2\"",
@@ -10997,34 +10485,6 @@
         "id": 8,
         "name": "Асинхрон",
         "shortName": "А"
-      },
-      "editors": [
-        {
-          "id": 70222,
-          "name": "Дмитрий",
-          "patronymic": "Николаевич",
-          "surname": "Балашов",
-          "gotQuestionsTag": 378
-        },
-        {
-          "id": 138511,
-          "name": "Дмитрий",
-          "patronymic": "Николаевич",
-          "surname": "Пяткин"
-        }
-      ]
-    },
-    {
-      "id": 14491,
-      "name": "ПараДим-2",
-      "longName": "Синхронный турнир \"ПараДим-2\"",
-      "dateStart": "2026-11-15T12:00:00+00:00",
-      "dateEnd": "2026-11-22T12:00:00+00:00",
-      "difficultyForecast": 2.8,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
       },
       "editors": [
         {
@@ -11177,83 +10637,6 @@
       ]
     },
     {
-      "id": 14496,
-      "name": "I Открытый Чемпионат Барселоны",
-      "longName": "I Открытый Чемпионат Барселоны",
-      "dateStart": "2026-11-21T11:00:00+00:00",
-      "dateEnd": "2026-11-22T14:00:00+00:00",
-      "type": {
-        "id": 2,
-        "name": "Обычный",
-        "shortName": "Т"
-      },
-      "editors": [
-        {
-          "id": 5224,
-          "name": "Тарас",
-          "patronymic": "Зиновьевич",
-          "surname": "Вахрив",
-          "gotQuestionsTag": 366
-        },
-        {
-          "id": 10509,
-          "name": "Александр",
-          "patronymic": "Константинович",
-          "surname": "Ермишкин",
-          "gotQuestionsTag": 1358
-        },
-        {
-          "id": 16329,
-          "name": "Ксения",
-          "patronymic": "Андреевна",
-          "surname": "Шагал",
-          "gotQuestionsTag": 346
-        },
-        {
-          "id": 35385,
-          "name": "Эдуард",
-          "patronymic": "Александрович",
-          "surname": "Шагал",
-          "gotQuestionsTag": 312
-        },
-        {
-          "id": 36035,
-          "name": "Алексей",
-          "patronymic": "Владимирович",
-          "surname": "Шередега",
-          "gotQuestionsTag": 106
-        },
-        {
-          "id": 46788,
-          "name": "Александр",
-          "patronymic": "Владимирович",
-          "surname": "Мерзликин",
-          "gotQuestionsTag": 365
-        },
-        {
-          "id": 101861,
-          "name": "Дмитрий",
-          "patronymic": "Михайлович",
-          "surname": "Стальнухин",
-          "gotQuestionsTag": 12102
-        },
-        {
-          "id": 170136,
-          "name": "Фёдор",
-          "patronymic": "Борисович",
-          "surname": "Журавлёв",
-          "gotQuestionsTag": 13403
-        },
-        {
-          "id": 175974,
-          "name": "Филипп",
-          "patronymic": "Анатольевич",
-          "surname": "Тучак",
-          "gotQuestionsTag": 1140
-        }
-      ]
-    },
-    {
       "id": 14497,
       "name": "CINEMARATHON. Ноябрь",
       "longName": "Асинхронный турнир \"CINEMARATHON. Ноябрь\"",
@@ -11328,56 +10711,6 @@
       ]
     },
     {
-      "id": 14501,
-      "name": "Второй турнир памяти Михаила Петрова",
-      "longName": "Второй турнир памяти Михаила Петрова (синхрон)",
-      "dateStart": "2026-12-05T09:00:00+00:00",
-      "dateEnd": "2026-12-12T09:00:00+00:00",
-      "difficultyForecast": 4.3,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 22438,
-          "name": "Дмитрий",
-          "patronymic": "Александрович",
-          "surname": "Некипелов",
-          "gotQuestionsTag": 2874
-        },
-        {
-          "id": 33331,
-          "name": "Дарья",
-          "patronymic": "Владимировна",
-          "surname": "Фирсова",
-          "gotQuestionsTag": 393
-        },
-        {
-          "id": 41662,
-          "name": "Александр",
-          "patronymic": "Петрович",
-          "surname": "Сиденко",
-          "gotQuestionsTag": 2882
-        },
-        {
-          "id": 94673,
-          "name": "Борис",
-          "patronymic": "Викторович",
-          "surname": "Липодат",
-          "gotQuestionsTag": 951
-        },
-        {
-          "id": 152701,
-          "name": "Игорь",
-          "patronymic": "Сергеевич",
-          "surname": "Музыкин",
-          "gotQuestionsTag": 11757
-        }
-      ]
-    },
-    {
       "id": 14502,
       "name": "ЧГК. Начало. Ноябрь",
       "longName": "ЧГК. Начало. Ноябрь",
@@ -11403,7 +10736,7 @@
       "name": "0 км. Асинхрон",
       "longName": "0 км. Асинхронная укороченная версия строгого синхрона \"Нулевой километр\"",
       "dateStart": "2026-11-06T15:00:00+00:00",
-      "dateEnd": "2026-11-29T20:59:00+00:00",
+      "dateEnd": "2026-12-06T20:59:00+00:00",
       "difficultyForecast": 7,
       "type": {
         "id": 8,
@@ -11514,28 +10847,6 @@
       ]
     },
     {
-      "id": 14505,
-      "name": "30 лет спустя",
-      "longName": "30 лет спустя",
-      "dateStart": "2026-11-21T11:00:00+00:00",
-      "dateEnd": "2026-11-21T14:00:00+00:00",
-      "difficultyForecast": 3.6,
-      "type": {
-        "id": 2,
-        "name": "Обычный",
-        "shortName": "Т"
-      },
-      "editors": [
-        {
-          "id": 28453,
-          "name": "Дмитрий",
-          "patronymic": "Фёдорович",
-          "surname": "Свинтицкий",
-          "gotQuestionsTag": 525
-        }
-      ]
-    },
-    {
       "id": 14506,
       "name": "Интеллектуальный воронёнок — 2026",
       "longName": "XII открытый школьный фестиваль интеллектуальных игр «Интеллектуальный воронёнок»",
@@ -11625,27 +10936,6 @@
       ]
     },
     {
-      "id": 14507,
-      "name": "Загадочные каменные лабиринты",
-      "longName": "Загадочные каменные лабиринты",
-      "dateStart": "2026-11-20T09:00:00+00:00",
-      "dateEnd": "2026-11-27T09:00:00+00:00",
-      "difficultyForecast": 5,
-      "type": {
-        "id": 3,
-        "name": "Синхрон",
-        "shortName": "С"
-      },
-      "editors": [
-        {
-          "id": 159589,
-          "name": "Дмитрий",
-          "patronymic": "Николаевич",
-          "surname": "Чесноков"
-        }
-      ]
-    },
-    {
       "id": 14508,
       "name": "Драже-29 (асинхрон/онлайн)",
       "longName": "Синхронный турнир «Драже», выпуск 29 (асинхрон/онлайн)",
@@ -11693,7 +10983,7 @@
       "name": "Изумрудные кнопки (а/о)",
       "longName": "Асинхронный турнир «Изумрудные кнопки»",
       "dateStart": "2026-11-07T15:00:00+00:00",
-      "dateEnd": "2026-12-04T18:45:00+00:00",
+      "dateEnd": "2026-12-11T18:45:00+00:00",
       "difficultyForecast": 2.42,
       "type": {
         "id": 8,
@@ -11715,7 +11005,7 @@
       "name": "Лига Сибири. II тур (онлайн)",
       "longName": "Лига Сибири. II тур (онлайн)",
       "dateStart": "2026-11-06T15:45:00+00:00",
-      "dateEnd": "2026-11-29T15:00:00+00:00",
+      "dateEnd": "2026-12-06T15:00:00+00:00",
       "type": {
         "id": 8,
         "name": "Асинхрон",
@@ -11871,6 +11161,13 @@
           "patronymic": "Владимирович",
           "surname": "Мерзляков",
           "gotQuestionsTag": 602
+        },
+        {
+          "id": 70220,
+          "name": "Василий",
+          "patronymic": "Михайлович",
+          "surname": "Корягин",
+          "gotQuestionsTag": 654
         },
         {
           "id": 70222,
@@ -12302,6 +11599,20 @@
       ]
     },
     {
+      "id": 14523,
+      "name": "Высшая лига Москвы. 3-й игровой день",
+      "longName": "Высшая лига Москвы сезона 2026/27. 3-й игровой день",
+      "dateStart": "2027-04-04T09:00:00+00:00",
+      "dateEnd": "2027-04-04T13:00:00+00:00",
+      "difficultyForecast": 7,
+      "type": {
+        "id": 2,
+        "name": "Обычный",
+        "shortName": "Т"
+      },
+      "editors": []
+    },
+    {
       "id": 14524,
       "name": "Владимир Open. Hard (асинхрон/онлайн)",
       "longName": "Владимир Open. Hard (асинхрон/онлайн)",
@@ -12550,115 +11861,6 @@
           "patronymic": "Николаевич",
           "surname": "Кураев",
           "gotQuestionsTag": 12305
-        }
-      ]
-    },
-    {
-      "id": 14531,
-      "name": "Первый день ЧСПб по КВРМ",
-      "longName": "Первый день Чемпионата Санкт-Петербурга по КВРМ 2026/2027",
-      "dateStart": "2026-11-22T08:30:00+00:00",
-      "dateEnd": "2026-11-22T12:00:00+00:00",
-      "difficultyForecast": 5.5,
-      "type": {
-        "id": 2,
-        "name": "Обычный",
-        "shortName": "Т"
-      },
-      "editors": [
-        {
-          "id": 1983,
-          "name": "Андрей",
-          "patronymic": "Алексеевич",
-          "surname": "Бабурин",
-          "gotQuestionsTag": 3848
-        },
-        {
-          "id": 5146,
-          "name": "Мария",
-          "patronymic": "Юрьевна",
-          "surname": "Васильева",
-          "gotQuestionsTag": 10673
-        },
-        {
-          "id": 8044,
-          "name": "Юлия",
-          "patronymic": "Александровна",
-          "surname": "Грибова"
-        },
-        {
-          "id": 23150,
-          "name": "Ольга",
-          "patronymic": "Николаевна",
-          "surname": "Ярмош",
-          "gotQuestionsTag": 6970
-        },
-        {
-          "id": 25288,
-          "name": "Жанна",
-          "patronymic": "Иосифовна",
-          "surname": "Подоляк",
-          "gotQuestionsTag": 1573
-        },
-        {
-          "id": 31493,
-          "name": "Сергей",
-          "patronymic": "Александрович",
-          "surname": "Терентьев",
-          "gotQuestionsTag": 6
-        },
-        {
-          "id": 33099,
-          "name": "Галина",
-          "patronymic": "Борисовна",
-          "surname": "Федулова",
-          "gotQuestionsTag": 7427
-        },
-        {
-          "id": 40630,
-          "name": "Евгения",
-          "patronymic": "Романовна",
-          "surname": "Креславская"
-        },
-        {
-          "id": 63516,
-          "name": "Иван",
-          "patronymic": "Евгеньевич",
-          "surname": "Плаксин",
-          "gotQuestionsTag": 2476
-        },
-        {
-          "id": 78100,
-          "name": "Ольга",
-          "patronymic": "Борисовна",
-          "surname": "Величко",
-          "gotQuestionsTag": 1883
-        },
-        {
-          "id": 104742,
-          "name": "Нина",
-          "patronymic": "Сергеевна",
-          "surname": "Пестерева"
-        },
-        {
-          "id": 107405,
-          "name": "Илья",
-          "patronymic": "Сергеевич",
-          "surname": "Исаков"
-        },
-        {
-          "id": 217110,
-          "name": "Андрей",
-          "patronymic": "Николаевич",
-          "surname": "Шинкаренко",
-          "gotQuestionsTag": 12354
-        },
-        {
-          "id": 218493,
-          "name": "Сергей",
-          "patronymic": "Сергеевич",
-          "surname": "Шеремет",
-          "gotQuestionsTag": 12584
         }
       ]
     },
@@ -12979,6 +12181,63 @@
           "patronymic": "Дамирович",
           "surname": "Шайткалиев",
           "gotQuestionsTag": 338
+        }
+      ]
+    },
+    {
+      "id": 14539,
+      "name": "Итиль Фест",
+      "longName": "Итиль Фест",
+      "dateStart": "2027-03-27T07:00:00+00:00",
+      "dateEnd": "2027-03-28T13:00:00+00:00",
+      "difficultyForecast": 2,
+      "type": {
+        "id": 2,
+        "name": "Обычный",
+        "shortName": "Т"
+      },
+      "editors": [
+        {
+          "id": 107043,
+          "name": "Григорий",
+          "patronymic": "Александрович",
+          "surname": "Зырянов",
+          "gotQuestionsTag": 651
+        },
+        {
+          "id": 134506,
+          "name": "Игорь",
+          "patronymic": "Вячеславович",
+          "surname": "Кулешов",
+          "gotQuestionsTag": 1095
+        },
+        {
+          "id": 136190,
+          "name": "Николай",
+          "patronymic": "Романович",
+          "surname": "Федоренко",
+          "gotQuestionsTag": 13494
+        },
+        {
+          "id": 168168,
+          "name": "Дмитрий",
+          "patronymic": "Евгеньевич",
+          "surname": "Яшин",
+          "gotQuestionsTag": 13430
+        },
+        {
+          "id": 217603,
+          "name": "Андрей",
+          "patronymic": "Игоревич",
+          "surname": "Ярусов",
+          "gotQuestionsTag": 13392
+        },
+        {
+          "id": 238574,
+          "name": "Николай",
+          "patronymic": "Владимирович",
+          "surname": "Быстров",
+          "gotQuestionsTag": 14555
         }
       ]
     },
@@ -13536,8 +12795,8 @@
       "id": 14557,
       "name": "Зимний синхронный Умлаут",
       "longName": "Международный турнир \"Зимний синхронный Умлаут 2027\"",
-      "dateStart": "2027-01-16T10:30:00+00:00",
-      "dateEnd": "2027-01-23T10:30:00+00:00",
+      "dateStart": "2027-01-30T10:30:00+00:00",
+      "dateEnd": "2027-02-06T10:30:00+00:00",
       "type": {
         "id": 3,
         "name": "Синхрон",
@@ -13550,6 +12809,20 @@
           "patronymic": "Леонидович",
           "surname": "Мозуль",
           "gotQuestionsTag": 85
+        },
+        {
+          "id": 43356,
+          "name": "Сергей",
+          "patronymic": "Викторович",
+          "surname": "Васильченко",
+          "gotQuestionsTag": 589
+        },
+        {
+          "id": 90455,
+          "name": "Сергей",
+          "patronymic": "Сергеевич",
+          "surname": "Никольский",
+          "gotQuestionsTag": 12163
         }
       ]
     },
@@ -13571,27 +12844,6 @@
           "patronymic": "Леонидович",
           "surname": "Мозуль",
           "gotQuestionsTag": 85
-        }
-      ]
-    },
-    {
-      "id": 14559,
-      "name": "Любительская лига Армении Игра 8",
-      "longName": "Любительская лига Армении Игра 8",
-      "dateStart": "2026-11-21T08:00:00+00:00",
-      "dateEnd": "2026-11-21T11:00:00+00:00",
-      "type": {
-        "id": 2,
-        "name": "Обычный",
-        "shortName": "Т"
-      },
-      "editors": [
-        {
-          "id": 61094,
-          "name": "Арутюн",
-          "patronymic": "Аликович",
-          "surname": "Арзуманян",
-          "gotQuestionsTag": 2871
         }
       ]
     },
@@ -13703,37 +12955,24 @@
       ]
     },
     {
-      "id": 14564,
-      "name": "Чемпионат Минска. Сезон 2026/2027. Тур 3",
-      "longName": "XXXII Чемпионат Минска. Сезон 2026/2027. Тур третий",
-      "dateStart": "2026-11-23T16:30:00+00:00",
-      "dateEnd": "2026-11-23T18:30:00+00:00",
+      "id": 14565,
+      "name": "Горбатый Маттерхорн 2026",
+      "longName": "«Горбатый Маттерхорн», ранее известный как Чемпионат Швейцарии по размышлениям о пенисе в течение минуты: зеркало Чёрного ЧГК на фестивале «Альпийский Эдельвейс 2026»",
+      "dateStart": "2026-11-27T17:00:00+00:00",
+      "dateEnd": "2027-03-29T20:55:00+00:00",
+      "difficultyForecast": 3.5,
       "type": {
-        "id": 2,
-        "name": "Обычный",
-        "shortName": "Т"
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
       },
       "editors": [
         {
-          "id": 28379,
-          "name": "Константин",
-          "patronymic": "Владимирович",
-          "surname": "Сахаров",
-          "gotQuestionsTag": 119
-        },
-        {
-          "id": 37584,
-          "name": "Иван",
-          "patronymic": "Андреевич",
-          "surname": "Ерёмин",
-          "gotQuestionsTag": 264
-        },
-        {
-          "id": 61905,
-          "name": "Тимур",
-          "patronymic": "Дамирович",
-          "surname": "Шайткалиев",
-          "gotQuestionsTag": 338
+          "id": 23740,
+          "name": "Владимир",
+          "patronymic": "Сергеевич",
+          "surname": "Островский",
+          "gotQuestionsTag": 112
         }
       ]
     },
@@ -14481,6 +13720,1570 @@
           "name": "Александр",
           "patronymic": "Геннадьевич",
           "surname": "Жакун"
+        }
+      ]
+    },
+    {
+      "id": 14609,
+      "name": "Точка сборки. Узел Первый",
+      "longName": "Синхронный конкурсный турнир \"Точка сборки. Узел Первый\"",
+      "dateStart": "2026-12-20T14:00:00+00:00",
+      "dateEnd": "2026-12-27T14:00:00+00:00",
+      "difficultyForecast": 4.5,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 15727,
+          "name": "Александр",
+          "patronymic": "Геннадьевич",
+          "surname": "Коробейников",
+          "gotQuestionsTag": 72
+        },
+        {
+          "id": 16837,
+          "name": "Наталья",
+          "patronymic": "Алексеевна",
+          "surname": "Кудряшова",
+          "gotQuestionsTag": 705
+        },
+        {
+          "id": 28379,
+          "name": "Константин",
+          "patronymic": "Владимирович",
+          "surname": "Сахаров",
+          "gotQuestionsTag": 119
+        }
+      ]
+    },
+    {
+      "id": 14610,
+      "name": "Точка сборки. Узел Первый (асинхрон/онлайн)",
+      "longName": "Асинхронный конкурсный турнир «Точка сборки. Узел Первый»",
+      "dateStart": "2026-12-27T17:00:00+00:00",
+      "dateEnd": "2027-01-17T17:00:00+00:00",
+      "difficultyForecast": 4.5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 15727,
+          "name": "Александр",
+          "patronymic": "Геннадьевич",
+          "surname": "Коробейников",
+          "gotQuestionsTag": 72
+        },
+        {
+          "id": 16837,
+          "name": "Наталья",
+          "patronymic": "Алексеевна",
+          "surname": "Кудряшова",
+          "gotQuestionsTag": 705
+        },
+        {
+          "id": 28379,
+          "name": "Константин",
+          "patronymic": "Владимирович",
+          "surname": "Сахаров",
+          "gotQuestionsTag": 119
+        }
+      ]
+    },
+    {
+      "id": 14612,
+      "name": "Zhodino Major 2026: Bumblebee",
+      "longName": "Зеркало республиканский турнир \"Zhodino Major 2026\". Bumblebee (простой)",
+      "dateStart": "2026-12-07T09:00:00+00:00",
+      "dateEnd": "2026-12-14T09:00:00+00:00",
+      "difficultyForecast": 4.5,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 66189,
+          "name": "Дмитрий",
+          "patronymic": "Анатольевич",
+          "surname": "Буценец",
+          "gotQuestionsTag": 454
+        },
+        {
+          "id": 81696,
+          "name": "Ренат",
+          "patronymic": "Фирузович",
+          "surname": "Рустамов",
+          "gotQuestionsTag": 2398
+        },
+        {
+          "id": 90996,
+          "name": "Владимир",
+          "patronymic": "Вячеславович",
+          "surname": "Осипчук",
+          "gotQuestionsTag": 213
+        },
+        {
+          "id": 101916,
+          "name": "Константин",
+          "patronymic": "Александрович",
+          "surname": "Насковец"
+        },
+        {
+          "id": 113508,
+          "name": "Юлия",
+          "patronymic": "Дмитриевна",
+          "surname": "Шилкина"
+        },
+        {
+          "id": 202030,
+          "name": "Полина",
+          "patronymic": "Дмитриевна",
+          "surname": "Гриб"
+        }
+      ]
+    },
+    {
+      "id": 14613,
+      "name": "Zhodino Major 2026: Bumblebee (асинхрон)",
+      "longName": "Зеркало республиканский турнир \"Zhodino Major 2026\". Bumblebee (простой) (асинхрон)",
+      "dateStart": "2026-12-14T12:00:00+00:00",
+      "dateEnd": "2026-12-28T12:00:00+00:00",
+      "difficultyForecast": 4.5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 66189,
+          "name": "Дмитрий",
+          "patronymic": "Анатольевич",
+          "surname": "Буценец",
+          "gotQuestionsTag": 454
+        },
+        {
+          "id": 81696,
+          "name": "Ренат",
+          "patronymic": "Фирузович",
+          "surname": "Рустамов",
+          "gotQuestionsTag": 2398
+        },
+        {
+          "id": 90996,
+          "name": "Владимир",
+          "patronymic": "Вячеславович",
+          "surname": "Осипчук",
+          "gotQuestionsTag": 213
+        },
+        {
+          "id": 101916,
+          "name": "Константин",
+          "patronymic": "Александрович",
+          "surname": "Насковец"
+        },
+        {
+          "id": 113508,
+          "name": "Юлия",
+          "patronymic": "Дмитриевна",
+          "surname": "Шилкина"
+        },
+        {
+          "id": 202030,
+          "name": "Полина",
+          "patronymic": "Дмитриевна",
+          "surname": "Гриб"
+        }
+      ]
+    },
+    {
+      "id": 14614,
+      "name": "Сугробушки. Кубок дружбы",
+      "longName": "Сугробушки. Кубок дружбы",
+      "dateStart": "2027-01-09T09:00:00+00:00",
+      "dateEnd": "2027-01-16T09:00:00+00:00",
+      "difficultyForecast": 4.2,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 12160,
+          "name": "Михаил",
+          "patronymic": "Андреевич",
+          "surname": "Иванов",
+          "gotQuestionsTag": 40
+        },
+        {
+          "id": 31493,
+          "name": "Сергей",
+          "patronymic": "Александрович",
+          "surname": "Терентьев",
+          "gotQuestionsTag": 6
+        },
+        {
+          "id": 36120,
+          "name": "Серафим",
+          "patronymic": "Александрович",
+          "surname": "Шибанов",
+          "gotQuestionsTag": 336
+        },
+        {
+          "id": 90996,
+          "name": "Владимир",
+          "patronymic": "Вячеславович",
+          "surname": "Осипчук",
+          "gotQuestionsTag": 213
+        },
+        {
+          "id": 120820,
+          "name": "Алексей",
+          "patronymic": "Дмитриевич",
+          "surname": "Анискович",
+          "gotQuestionsTag": 12333
+        },
+        {
+          "id": 238962,
+          "name": "Максим",
+          "patronymic": "Дмитриевич",
+          "surname": "Круглов",
+          "gotQuestionsTag": 12185
+        }
+      ]
+    },
+    {
+      "id": 14615,
+      "name": "Сугробушки. Кубок дружбы",
+      "longName": "Сугробушки. Кубок дружбы",
+      "dateStart": "2027-01-16T12:00:00+00:00",
+      "dateEnd": "2027-02-15T12:00:00+00:00",
+      "difficultyForecast": 4.2,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 12160,
+          "name": "Михаил",
+          "patronymic": "Андреевич",
+          "surname": "Иванов",
+          "gotQuestionsTag": 40
+        },
+        {
+          "id": 31493,
+          "name": "Сергей",
+          "patronymic": "Александрович",
+          "surname": "Терентьев",
+          "gotQuestionsTag": 6
+        },
+        {
+          "id": 36120,
+          "name": "Серафим",
+          "patronymic": "Александрович",
+          "surname": "Шибанов",
+          "gotQuestionsTag": 336
+        },
+        {
+          "id": 90996,
+          "name": "Владимир",
+          "patronymic": "Вячеславович",
+          "surname": "Осипчук",
+          "gotQuestionsTag": 213
+        },
+        {
+          "id": 120820,
+          "name": "Алексей",
+          "patronymic": "Дмитриевич",
+          "surname": "Анискович",
+          "gotQuestionsTag": 12333
+        },
+        {
+          "id": 238962,
+          "name": "Максим",
+          "patronymic": "Дмитриевич",
+          "surname": "Круглов",
+          "gotQuestionsTag": 12185
+        }
+      ]
+    },
+    {
+      "id": 14616,
+      "name": "Zhodino Major 2026: Optimus Prime",
+      "longName": "Республиканский турнир \"Zhodino Major 2026\". Optimus Prime (сложный)",
+      "dateStart": "2026-12-14T09:00:00+00:00",
+      "dateEnd": "2026-12-21T09:00:00+00:00",
+      "difficultyForecast": 5,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 18305,
+          "name": "Евгений",
+          "patronymic": "Игоревич",
+          "surname": "Лешкович",
+          "gotQuestionsTag": 15
+        },
+        {
+          "id": 121226,
+          "name": "Павел",
+          "patronymic": "Викторович",
+          "surname": "Парфианович",
+          "gotQuestionsTag": 12332
+        },
+        {
+          "id": 135512,
+          "name": "Михаил",
+          "patronymic": "Викторович",
+          "surname": "Наталевич",
+          "gotQuestionsTag": 12402
+        }
+      ]
+    },
+    {
+      "id": 14617,
+      "name": "Zhodino Major 2026: Optimus Prime (асинхрон)",
+      "longName": "Республиканский турнир \"Zhodino Major 2026\". Optimus Prime (сложный) (асинхрон)",
+      "dateStart": "2026-12-21T12:00:00+00:00",
+      "dateEnd": "2027-01-04T12:00:00+00:00",
+      "difficultyForecast": 5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 18305,
+          "name": "Евгений",
+          "patronymic": "Игоревич",
+          "surname": "Лешкович",
+          "gotQuestionsTag": 15
+        },
+        {
+          "id": 121226,
+          "name": "Павел",
+          "patronymic": "Викторович",
+          "surname": "Парфианович",
+          "gotQuestionsTag": 12332
+        },
+        {
+          "id": 135512,
+          "name": "Михаил",
+          "patronymic": "Викторович",
+          "surname": "Наталевич",
+          "gotQuestionsTag": 12402
+        }
+      ]
+    },
+    {
+      "id": 14618,
+      "name": "CINEMARATHON. Декабрь",
+      "longName": "Асинхронный турнир \"CINEMARATHON. Декабрь\"",
+      "dateStart": "2026-11-30T21:00:00+00:00",
+      "dateEnd": "2026-12-31T20:59:00+00:00",
+      "difficultyForecast": 4.04,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 108329,
+          "name": "Евгений",
+          "patronymic": "Николаевич",
+          "surname": "Долженков",
+          "gotQuestionsTag": 964
+        }
+      ]
+    },
+    {
+      "id": 14619,
+      "name": "ЧГК. Начало. Декабрь",
+      "longName": "ЧГК. Начало. Декабрь",
+      "dateStart": "2026-12-01T04:00:00+00:00",
+      "dateEnd": "2027-01-01T04:00:00+00:00",
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 20700,
+          "name": "Максим",
+          "patronymic": "Петрович",
+          "surname": "Мерзляков",
+          "gotQuestionsTag": 267
+        }
+      ]
+    },
+    {
+      "id": 14620,
+      "name": "5 башен - 13 (синхрон)",
+      "longName": "Международный синхронный турнир \"5 башен - 13\"",
+      "dateStart": "2027-01-16T09:30:00+00:00",
+      "dateEnd": "2027-01-23T09:30:00+00:00",
+      "difficultyForecast": 3.7,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 29010,
+          "name": "Александр",
+          "patronymic": "Михайлович",
+          "surname": "Сидоренков",
+          "gotQuestionsTag": 120
+        }
+      ]
+    },
+    {
+      "id": 14621,
+      "name": "5 башен - 13 (асинхрон/онлайн)",
+      "longName": "Международный асинхронный турнир \"5 башен - 13\"",
+      "dateStart": "2027-01-24T09:00:00+00:00",
+      "dateEnd": "2027-02-16T20:55:00+00:00",
+      "difficultyForecast": 3.7,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 29010,
+          "name": "Александр",
+          "patronymic": "Михайлович",
+          "surname": "Сидоренков",
+          "gotQuestionsTag": 120
+        }
+      ]
+    },
+    {
+      "id": 14622,
+      "name": "12 граней-2026. На грани-2. (асинхрон/онлайн)",
+      "longName": "Асинхронный турнир \"12 граней-2026. На грани-2\"",
+      "dateStart": "2026-12-27T11:00:00+00:00",
+      "dateEnd": "2027-01-26T11:00:00+00:00",
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 7236,
+          "name": "Алексей",
+          "patronymic": "Викторович",
+          "surname": "Гноевых",
+          "gotQuestionsTag": 524
+        },
+        {
+          "id": 9101,
+          "name": "Игорь",
+          "patronymic": "Николаевич",
+          "surname": "Демьянцев",
+          "gotQuestionsTag": 367
+        },
+        {
+          "id": 14290,
+          "name": "Дмитрий",
+          "patronymic": "Николаевич",
+          "surname": "Китаев",
+          "gotQuestionsTag": 124
+        },
+        {
+          "id": 19510,
+          "name": "Павел",
+          "patronymic": "Андреевич",
+          "surname": "Малецкий",
+          "gotQuestionsTag": 2415
+        },
+        {
+          "id": 20701,
+          "name": "Роман",
+          "patronymic": "Владимирович",
+          "surname": "Мерзляков",
+          "gotQuestionsTag": 602
+        },
+        {
+          "id": 70220,
+          "name": "Василий",
+          "patronymic": "Михайлович",
+          "surname": "Корягин",
+          "gotQuestionsTag": 654
+        },
+        {
+          "id": 70222,
+          "name": "Дмитрий",
+          "patronymic": "Николаевич",
+          "surname": "Балашов",
+          "gotQuestionsTag": 378
+        },
+        {
+          "id": 74143,
+          "name": "Александр",
+          "patronymic": "Александрович",
+          "surname": "Мищенко",
+          "gotQuestionsTag": 676
+        },
+        {
+          "id": 86641,
+          "name": "Максим",
+          "patronymic": "Андреевич",
+          "surname": "Абрамов",
+          "gotQuestionsTag": 653
+        },
+        {
+          "id": 192950,
+          "name": "Михаил",
+          "patronymic": "Геннадьевич",
+          "surname": "Богданов",
+          "gotQuestionsTag": 548
+        },
+        {
+          "id": 222641,
+          "name": "Георгий",
+          "patronymic": "Борисович",
+          "surname": "Талисайнен",
+          "gotQuestionsTag": 12268
+        },
+        {
+          "id": 327306,
+          "name": "Андрей",
+          "patronymic": "Викторович",
+          "surname": "Первозванный",
+          "gotQuestionsTag": 15574
+        }
+      ]
+    },
+    {
+      "id": 14623,
+      "name": "Синхрон Открытого Чемпионата Барселоны. Фасад славы.",
+      "longName": "Синхрон Открытого Чемпионата Барселоны. Фасад славы.",
+      "dateStart": "2026-12-06T11:00:00+00:00",
+      "dateEnd": "2026-12-13T11:00:00+00:00",
+      "difficultyForecast": 4.5,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 10509,
+          "name": "Александр",
+          "patronymic": "Константинович",
+          "surname": "Ермишкин",
+          "gotQuestionsTag": 1358
+        },
+        {
+          "id": 16329,
+          "name": "Ксения",
+          "patronymic": "Андреевна",
+          "surname": "Шагал",
+          "gotQuestionsTag": 346
+        },
+        {
+          "id": 35385,
+          "name": "Эдуард",
+          "patronymic": "Александрович",
+          "surname": "Шагал",
+          "gotQuestionsTag": 312
+        },
+        {
+          "id": 36035,
+          "name": "Алексей",
+          "patronymic": "Владимирович",
+          "surname": "Шередега",
+          "gotQuestionsTag": 106
+        },
+        {
+          "id": 46788,
+          "name": "Александр",
+          "patronymic": "Владимирович",
+          "surname": "Мерзликин",
+          "gotQuestionsTag": 365
+        },
+        {
+          "id": 101861,
+          "name": "Дмитрий",
+          "patronymic": "Михайлович",
+          "surname": "Стальнухин",
+          "gotQuestionsTag": 12102
+        },
+        {
+          "id": 170136,
+          "name": "Фёдор",
+          "patronymic": "Борисович",
+          "surname": "Журавлёв",
+          "gotQuestionsTag": 13403
+        },
+        {
+          "id": 175974,
+          "name": "Филипп",
+          "patronymic": "Анатольевич",
+          "surname": "Тучак",
+          "gotQuestionsTag": 1140
+        }
+      ]
+    },
+    {
+      "id": 14624,
+      "name": "Асинхрон Открытого Чемпионата Барселоны. Фасад славы.",
+      "longName": "Асинхрон Открытого Чемпионата Барселоны. Фасад славы.",
+      "dateStart": "2026-12-13T14:00:00+00:00",
+      "dateEnd": "2027-01-12T14:00:00+00:00",
+      "difficultyForecast": 4.5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 10509,
+          "name": "Александр",
+          "patronymic": "Константинович",
+          "surname": "Ермишкин",
+          "gotQuestionsTag": 1358
+        },
+        {
+          "id": 16329,
+          "name": "Ксения",
+          "patronymic": "Андреевна",
+          "surname": "Шагал",
+          "gotQuestionsTag": 346
+        },
+        {
+          "id": 35385,
+          "name": "Эдуард",
+          "patronymic": "Александрович",
+          "surname": "Шагал",
+          "gotQuestionsTag": 312
+        },
+        {
+          "id": 36035,
+          "name": "Алексей",
+          "patronymic": "Владимирович",
+          "surname": "Шередега",
+          "gotQuestionsTag": 106
+        },
+        {
+          "id": 46788,
+          "name": "Александр",
+          "patronymic": "Владимирович",
+          "surname": "Мерзликин",
+          "gotQuestionsTag": 365
+        },
+        {
+          "id": 101861,
+          "name": "Дмитрий",
+          "patronymic": "Михайлович",
+          "surname": "Стальнухин",
+          "gotQuestionsTag": 12102
+        },
+        {
+          "id": 170136,
+          "name": "Фёдор",
+          "patronymic": "Борисович",
+          "surname": "Журавлёв",
+          "gotQuestionsTag": 13403
+        },
+        {
+          "id": 175974,
+          "name": "Филипп",
+          "patronymic": "Анатольевич",
+          "surname": "Тучак",
+          "gotQuestionsTag": 1140
+        }
+      ]
+    },
+    {
+      "id": 14625,
+      "name": "Синхрон Открытого Чемпионата Барселоны. Фасад страстей.",
+      "longName": "Синхрон Открытого Чемпионата Барселоны. Фасад страстей.",
+      "dateStart": "2026-12-13T11:00:00+00:00",
+      "dateEnd": "2026-12-20T11:00:00+00:00",
+      "difficultyForecast": 6,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 10509,
+          "name": "Александр",
+          "patronymic": "Константинович",
+          "surname": "Ермишкин",
+          "gotQuestionsTag": 1358
+        },
+        {
+          "id": 16329,
+          "name": "Ксения",
+          "patronymic": "Андреевна",
+          "surname": "Шагал",
+          "gotQuestionsTag": 346
+        },
+        {
+          "id": 35385,
+          "name": "Эдуард",
+          "patronymic": "Александрович",
+          "surname": "Шагал",
+          "gotQuestionsTag": 312
+        },
+        {
+          "id": 36035,
+          "name": "Алексей",
+          "patronymic": "Владимирович",
+          "surname": "Шередега",
+          "gotQuestionsTag": 106
+        },
+        {
+          "id": 46788,
+          "name": "Александр",
+          "patronymic": "Владимирович",
+          "surname": "Мерзликин",
+          "gotQuestionsTag": 365
+        },
+        {
+          "id": 101861,
+          "name": "Дмитрий",
+          "patronymic": "Михайлович",
+          "surname": "Стальнухин",
+          "gotQuestionsTag": 12102
+        },
+        {
+          "id": 170136,
+          "name": "Фёдор",
+          "patronymic": "Борисович",
+          "surname": "Журавлёв",
+          "gotQuestionsTag": 13403
+        },
+        {
+          "id": 175974,
+          "name": "Филипп",
+          "patronymic": "Анатольевич",
+          "surname": "Тучак",
+          "gotQuestionsTag": 1140
+        }
+      ]
+    },
+    {
+      "id": 14626,
+      "name": "Асинхрон Открытого Чемпионата Барселоны. Фасад страстей.",
+      "longName": "Асинхрон Открытого Чемпионата Барселоны. Фасад страстей.",
+      "dateStart": "2026-12-20T14:00:00+00:00",
+      "dateEnd": "2027-01-19T14:00:00+00:00",
+      "difficultyForecast": 6,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 10509,
+          "name": "Александр",
+          "patronymic": "Константинович",
+          "surname": "Ермишкин",
+          "gotQuestionsTag": 1358
+        },
+        {
+          "id": 16329,
+          "name": "Ксения",
+          "patronymic": "Андреевна",
+          "surname": "Шагал",
+          "gotQuestionsTag": 346
+        },
+        {
+          "id": 35385,
+          "name": "Эдуард",
+          "patronymic": "Александрович",
+          "surname": "Шагал",
+          "gotQuestionsTag": 312
+        },
+        {
+          "id": 36035,
+          "name": "Алексей",
+          "patronymic": "Владимирович",
+          "surname": "Шередега",
+          "gotQuestionsTag": 106
+        },
+        {
+          "id": 46788,
+          "name": "Александр",
+          "patronymic": "Владимирович",
+          "surname": "Мерзликин",
+          "gotQuestionsTag": 365
+        },
+        {
+          "id": 101861,
+          "name": "Дмитрий",
+          "patronymic": "Михайлович",
+          "surname": "Стальнухин",
+          "gotQuestionsTag": 12102
+        },
+        {
+          "id": 170136,
+          "name": "Фёдор",
+          "patronymic": "Борисович",
+          "surname": "Журавлёв",
+          "gotQuestionsTag": 13403
+        },
+        {
+          "id": 175974,
+          "name": "Филипп",
+          "patronymic": "Анатольевич",
+          "surname": "Тучак",
+          "gotQuestionsTag": 1140
+        }
+      ]
+    },
+    {
+      "id": 14627,
+      "name": "Тминное поле-5 (синхрон, as was seen in Самара on Самариум)",
+      "longName": "Тминное поле-5: joy as an act of Samarium",
+      "dateStart": "2026-12-11T23:00:00+00:00",
+      "dateEnd": "2026-12-18T23:00:00+00:00",
+      "difficultyForecast": 5.5,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 54136,
+          "name": "Амаль",
+          "patronymic": "Бахтиёрович",
+          "surname": "Имангулов",
+          "gotQuestionsTag": 1083
+        },
+        {
+          "id": 72504,
+          "name": "Фёдор",
+          "patronymic": "Сергеевич",
+          "surname": "Жельне",
+          "gotQuestionsTag": 332
+        },
+        {
+          "id": 86775,
+          "name": "Рузель",
+          "patronymic": "Сабитович",
+          "surname": "Халиуллин",
+          "gotQuestionsTag": 331
+        },
+        {
+          "id": 143935,
+          "name": "Дарьяна",
+          "patronymic": "Андреевна",
+          "surname": "Добрянская",
+          "gotQuestionsTag": 2396
+        },
+        {
+          "id": 145593,
+          "name": "Вагиф",
+          "patronymic": "Валехович",
+          "surname": "Мирзоев",
+          "gotQuestionsTag": 11717
+        }
+      ]
+    },
+    {
+      "id": 14628,
+      "name": "Тминное поле-5 (а/о, as was seen in Самара on Самариум)",
+      "longName": "Тминное поле-5: joy as an act of Samarium",
+      "dateStart": "2026-12-19T02:00:00+00:00",
+      "dateEnd": "2027-02-02T02:00:00+00:00",
+      "difficultyForecast": 5.5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 54136,
+          "name": "Амаль",
+          "patronymic": "Бахтиёрович",
+          "surname": "Имангулов",
+          "gotQuestionsTag": 1083
+        },
+        {
+          "id": 72504,
+          "name": "Фёдор",
+          "patronymic": "Сергеевич",
+          "surname": "Жельне",
+          "gotQuestionsTag": 332
+        },
+        {
+          "id": 86775,
+          "name": "Рузель",
+          "patronymic": "Сабитович",
+          "surname": "Халиуллин",
+          "gotQuestionsTag": 331
+        },
+        {
+          "id": 143935,
+          "name": "Дарьяна",
+          "patronymic": "Андреевна",
+          "surname": "Добрянская",
+          "gotQuestionsTag": 2396
+        },
+        {
+          "id": 145593,
+          "name": "Вагиф",
+          "patronymic": "Валехович",
+          "surname": "Мирзоев",
+          "gotQuestionsTag": 11717
+        }
+      ]
+    },
+    {
+      "id": 14629,
+      "name": "Драже-30 (асинхрон/онлайн)",
+      "longName": "Синхронный турнир «Драже», выпуск 30  (асинхрон/онлайн)",
+      "dateStart": "2026-12-12T15:00:00+00:00",
+      "dateEnd": "2027-01-09T15:00:00+00:00",
+      "difficultyForecast": 3,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 16471,
+          "name": "Валерий",
+          "patronymic": "Игоревич",
+          "surname": "Криволапов",
+          "gotQuestionsTag": 118
+        },
+        {
+          "id": 28379,
+          "name": "Константин",
+          "patronymic": "Владимирович",
+          "surname": "Сахаров",
+          "gotQuestionsTag": 119
+        },
+        {
+          "id": 36120,
+          "name": "Серафим",
+          "patronymic": "Александрович",
+          "surname": "Шибанов",
+          "gotQuestionsTag": 336
+        }
+      ]
+    },
+    {
+      "id": 14630,
+      "name": "Мира",
+      "longName": "Железнодорожный пункт: Мира",
+      "dateStart": "2026-12-07T09:00:00+00:00",
+      "dateEnd": "2026-12-14T09:00:00+00:00",
+      "difficultyForecast": 3,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 310216,
+          "name": "Рей",
+          "patronymic": "Евгеньевна",
+          "surname": "Тьебо",
+          "gotQuestionsTag": 15839
+        }
+      ]
+    },
+    {
+      "id": 14631,
+      "name": "Мира",
+      "longName": "Железнодорожный пункт: Мира",
+      "dateStart": "2026-12-14T12:00:00+00:00",
+      "dateEnd": "2027-01-13T12:00:00+00:00",
+      "difficultyForecast": 3,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 310216,
+          "name": "Рей",
+          "patronymic": "Евгеньевна",
+          "surname": "Тьебо",
+          "gotQuestionsTag": 15839
+        }
+      ]
+    },
+    {
+      "id": 14632,
+      "name": "Школьная лига Евразии. III тур",
+      "longName": "VIII Международный синхронный турнир по \"Что? Где? Когда?\" - Школьная лига Евразии. III тур",
+      "dateStart": "2026-12-04T02:00:00+00:00",
+      "dateEnd": "2026-12-20T13:45:00+00:00",
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 82572,
+          "name": "Альмар",
+          "surname": "Акбари",
+          "gotQuestionsTag": 12191
+        },
+        {
+          "id": 84511,
+          "name": "Дмитрий",
+          "patronymic": "Евгеньевич",
+          "surname": "Богданов",
+          "gotQuestionsTag": 584
+        },
+        {
+          "id": 107043,
+          "name": "Григорий",
+          "patronymic": "Александрович",
+          "surname": "Зырянов",
+          "gotQuestionsTag": 651
+        }
+      ]
+    },
+    {
+      "id": 14633,
+      "name": "Кубок Байкала: Омуль холодного копчения",
+      "longName": "Кубок Байкала: Омуль холодного копчения",
+      "dateStart": "2026-12-01T04:00:00+00:00",
+      "dateEnd": "2027-01-31T04:00:00+00:00",
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 30598,
+          "name": "Павел",
+          "patronymic": "Сергеевич",
+          "surname": "Столяров",
+          "gotQuestionsTag": 11959
+        },
+        {
+          "id": 38047,
+          "name": "Олег",
+          "patronymic": "Сергеевич",
+          "surname": "Михеев",
+          "gotQuestionsTag": 172
+        },
+        {
+          "id": 134506,
+          "name": "Игорь",
+          "patronymic": "Вячеславович",
+          "surname": "Кулешов",
+          "gotQuestionsTag": 1095
+        }
+      ]
+    },
+    {
+      "id": 14634,
+      "name": "Кубок Байкала: Омуль горячего копчения",
+      "longName": "Кубок Байкала: Омуль горячего копчения",
+      "dateStart": "2026-12-01T04:00:00+00:00",
+      "dateEnd": "2027-01-31T04:00:00+00:00",
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 20700,
+          "name": "Максим",
+          "patronymic": "Петрович",
+          "surname": "Мерзляков",
+          "gotQuestionsTag": 267
+        },
+        {
+          "id": 23737,
+          "name": "Андрей",
+          "patronymic": "Вячеславович",
+          "surname": "Островский",
+          "gotQuestionsTag": 104
+        },
+        {
+          "id": 40939,
+          "name": "Андрей",
+          "patronymic": "Сергеевич",
+          "surname": "Скиренко",
+          "gotQuestionsTag": 109
+        }
+      ]
+    },
+    {
+      "id": 14635,
+      "name": "Драже-31",
+      "longName": "Синхронный турнир «Драже», выпуск 31",
+      "dateStart": "2027-01-30T09:00:00+00:00",
+      "dateEnd": "2027-02-06T09:00:00+00:00",
+      "difficultyForecast": 3,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 28379,
+          "name": "Константин",
+          "patronymic": "Владимирович",
+          "surname": "Сахаров",
+          "gotQuestionsTag": 119
+        },
+        {
+          "id": 69107,
+          "name": "Андрей",
+          "patronymic": "Владимирович",
+          "surname": "Волков",
+          "gotQuestionsTag": 27
+        },
+        {
+          "id": 121226,
+          "name": "Павел",
+          "patronymic": "Викторович",
+          "surname": "Парфианович",
+          "gotQuestionsTag": 12332
+        }
+      ]
+    },
+    {
+      "id": 14636,
+      "name": "Драже-31 (асинхрон/онлайн)",
+      "longName": "Синхронный турнир «Драже», выпуск 31 (асинхрон/онлайн)",
+      "dateStart": "2027-02-06T12:00:00+00:00",
+      "dateEnd": "2027-03-06T12:00:00+00:00",
+      "difficultyForecast": 3,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 28379,
+          "name": "Константин",
+          "patronymic": "Владимирович",
+          "surname": "Сахаров",
+          "gotQuestionsTag": 119
+        },
+        {
+          "id": 69107,
+          "name": "Андрей",
+          "patronymic": "Владимирович",
+          "surname": "Волков",
+          "gotQuestionsTag": 27
+        },
+        {
+          "id": 121226,
+          "name": "Павел",
+          "patronymic": "Викторович",
+          "surname": "Парфианович",
+          "gotQuestionsTag": 12332
+        }
+      ]
+    },
+    {
+      "id": 14637,
+      "name": "Драже-32",
+      "longName": "Синхронный турнир «Драже», выпуск 32",
+      "dateStart": "2027-02-20T09:00:00+00:00",
+      "dateEnd": "2027-02-27T09:00:00+00:00",
+      "difficultyForecast": 3,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 26988,
+          "name": "Дмитрий",
+          "patronymic": "Александрович",
+          "surname": "Родионов",
+          "gotQuestionsTag": 308
+        },
+        {
+          "id": 28379,
+          "name": "Константин",
+          "patronymic": "Владимирович",
+          "surname": "Сахаров",
+          "gotQuestionsTag": 119
+        },
+        {
+          "id": 90455,
+          "name": "Сергей",
+          "patronymic": "Сергеевич",
+          "surname": "Никольский",
+          "gotQuestionsTag": 12163
+        }
+      ]
+    },
+    {
+      "id": 14638,
+      "name": "Драже-32 (асинхрон/онлайн)",
+      "longName": "Синхронный турнир «Драже», выпуск 32 (асинхрон/онлайн)",
+      "dateStart": "2027-02-27T12:00:00+00:00",
+      "dateEnd": "2027-03-27T12:00:00+00:00",
+      "difficultyForecast": 3,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 26988,
+          "name": "Дмитрий",
+          "patronymic": "Александрович",
+          "surname": "Родионов",
+          "gotQuestionsTag": 308
+        },
+        {
+          "id": 28379,
+          "name": "Константин",
+          "patronymic": "Владимирович",
+          "surname": "Сахаров",
+          "gotQuestionsTag": 119
+        },
+        {
+          "id": 90455,
+          "name": "Сергей",
+          "patronymic": "Сергеевич",
+          "surname": "Никольский",
+          "gotQuestionsTag": 12163
+        }
+      ]
+    },
+    {
+      "id": 14639,
+      "name": "Поки зорить Чумацький Шлях 3",
+      "longName": "Поки зорить Чумацький Шлях 3",
+      "dateStart": "2026-12-15T18:00:00+00:00",
+      "dateEnd": "2027-03-14T20:00:00+00:00",
+      "difficultyForecast": 3.5,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 12511,
+          "name": "Константин",
+          "patronymic": "Евгеньевич",
+          "surname": "Ильин",
+          "gotQuestionsTag": 5401
+        },
+        {
+          "id": 86490,
+          "name": "Евгений",
+          "patronymic": "Сергеевич",
+          "surname": "Филатов",
+          "gotQuestionsTag": 12427
+        },
+        {
+          "id": 117262,
+          "name": "Сергей",
+          "patronymic": "Евгеньевич",
+          "surname": "Черкасов",
+          "gotQuestionsTag": 13138
+        },
+        {
+          "id": 174409,
+          "name": "Станислав",
+          "patronymic": "Витальевич",
+          "surname": "Мерлян",
+          "gotQuestionsTag": 13850
+        }
+      ]
+    },
+    {
+      "id": 14640,
+      "name": "Бриллиантовое перо!",
+      "longName": "Бриллиантовое перо!",
+      "dateStart": "2027-01-15T14:00:00+00:00",
+      "dateEnd": "2027-01-22T14:00:00+00:00",
+      "difficultyForecast": 5,
+      "type": {
+        "id": 6,
+        "name": "Строго синхронный",
+        "shortName": "Ст"
+      },
+      "editors": [
+        {
+          "id": 64975,
+          "name": "Эмиль",
+          "patronymic": "Леонидович",
+          "surname": "Шалмиев",
+          "gotQuestionsTag": 6779
+        },
+        {
+          "id": 72203,
+          "name": "Леонид",
+          "patronymic": "Борисович",
+          "surname": "Шалмиев",
+          "gotQuestionsTag": 6781
+        }
+      ]
+    },
+    {
+      "id": 14641,
+      "name": "Золотое перо!",
+      "longName": "Золотое перо!",
+      "dateStart": "2026-12-19T09:00:00+00:00",
+      "dateEnd": "2026-12-26T09:00:00+00:00",
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 64975,
+          "name": "Эмиль",
+          "patronymic": "Леонидович",
+          "surname": "Шалмиев",
+          "gotQuestionsTag": 6779
+        }
+      ]
+    },
+    {
+      "id": 14642,
+      "name": "Чемпионат Тюмени по интеллектуальным играм. Осень 2026",
+      "longName": "Закрытие сезона по интеллектуальным играм в г. Тюмени. Осень 2026",
+      "dateStart": "2026-11-29T06:00:00+00:00",
+      "dateEnd": "2026-11-29T10:30:00+00:00",
+      "type": {
+        "id": 2,
+        "name": "Обычный",
+        "shortName": "Т"
+      },
+      "editors": [
+        {
+          "id": 137496,
+          "name": "Руслан",
+          "patronymic": "Рашидович",
+          "surname": "Алиев",
+          "gotQuestionsTag": 269
+        }
+      ]
+    },
+    {
+      "id": 14643,
+      "name": "Sims To Be: Vol. 29",
+      "longName": "Sims To Be: Vol. 29",
+      "dateStart": "2027-02-27T07:00:00+00:00",
+      "dateEnd": "2027-03-06T07:00:00+00:00",
+      "difficultyForecast": 4.2,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 36120,
+          "name": "Серафим",
+          "patronymic": "Александрович",
+          "surname": "Шибанов",
+          "gotQuestionsTag": 336
+        },
+        {
+          "id": 43356,
+          "name": "Сергей",
+          "patronymic": "Викторович",
+          "surname": "Васильченко",
+          "gotQuestionsTag": 589
+        },
+        {
+          "id": 51751,
+          "name": "Дария",
+          "patronymic": "Сагындыковна",
+          "surname": "Жылкыбаева",
+          "gotQuestionsTag": 2648
+        }
+      ]
+    },
+    {
+      "id": 14645,
+      "name": "Sims To Be: Vol. 28",
+      "longName": "Sims To Be: Vol. 28",
+      "dateStart": "2027-01-23T08:00:00+00:00",
+      "dateEnd": "2027-01-30T08:00:00+00:00",
+      "difficultyForecast": 4.2,
+      "type": {
+        "id": 3,
+        "name": "Синхрон",
+        "shortName": "С"
+      },
+      "editors": [
+        {
+          "id": 36120,
+          "name": "Серафим",
+          "patronymic": "Александрович",
+          "surname": "Шибанов",
+          "gotQuestionsTag": 336
+        },
+        {
+          "id": 72211,
+          "name": "Мария",
+          "patronymic": "Владимировна",
+          "surname": "Подрядчикова",
+          "gotQuestionsTag": 5
+        },
+        {
+          "id": 107043,
+          "name": "Григорий",
+          "patronymic": "Александрович",
+          "surname": "Зырянов",
+          "gotQuestionsTag": 651
+        }
+      ]
+    },
+    {
+      "id": 14646,
+      "name": "Sims To Be: Vol. 28 (а/о)",
+      "longName": "Sims To Be: Vol. 28 (а/о)",
+      "dateStart": "2027-01-30T15:00:00+00:00",
+      "dateEnd": "2027-03-01T15:00:00+00:00",
+      "difficultyForecast": 4.2,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 36120,
+          "name": "Серафим",
+          "patronymic": "Александрович",
+          "surname": "Шибанов",
+          "gotQuestionsTag": 336
+        },
+        {
+          "id": 72211,
+          "name": "Мария",
+          "patronymic": "Владимировна",
+          "surname": "Подрядчикова",
+          "gotQuestionsTag": 5
+        },
+        {
+          "id": 107043,
+          "name": "Григорий",
+          "patronymic": "Александрович",
+          "surname": "Зырянов",
+          "gotQuestionsTag": 651
+        }
+      ]
+    },
+    {
+      "id": 14647,
+      "name": "Sims To Be: Vol. 27 (а/о)",
+      "longName": "Sims To Be: Vol. 27 (а/о)",
+      "dateStart": "2026-12-19T15:00:00+00:00",
+      "dateEnd": "2027-01-16T18:45:00+00:00",
+      "difficultyForecast": 4.12,
+      "type": {
+        "id": 8,
+        "name": "Асинхрон",
+        "shortName": "А"
+      },
+      "editors": [
+        {
+          "id": 24744,
+          "name": "Александр",
+          "patronymic": "Антонович",
+          "surname": "Петровский",
+          "gotQuestionsTag": 856
+        },
+        {
+          "id": 36120,
+          "name": "Серафим",
+          "patronymic": "Александрович",
+          "surname": "Шибанов",
+          "gotQuestionsTag": 336
+        },
+        {
+          "id": 82347,
+          "name": "Александр",
+          "patronymic": "Александрович",
+          "surname": "Середа",
+          "gotQuestionsTag": 212
+        },
+        {
+          "id": 145593,
+          "name": "Вагиф",
+          "patronymic": "Валехович",
+          "surname": "Мирзоев",
+          "gotQuestionsTag": 11717
+        }
+      ]
+    },
+    {
+      "id": 14648,
+      "name": "Чемпионат Минска. Сезон 2026/2027. Тур 4",
+      "longName": "XXXII Чемпионат Минска. Сезон 2026/2027. Тур четвёртый",
+      "dateStart": "2026-12-07T15:50:00+00:00",
+      "dateEnd": "2026-12-07T18:30:00+00:00",
+      "difficultyForecast": 5,
+      "type": {
+        "id": 2,
+        "name": "Обычный",
+        "shortName": "Т"
+      },
+      "editors": [
+        {
+          "id": 3671,
+          "name": "Алексей",
+          "patronymic": "Алексеевич",
+          "surname": "Богословский",
+          "gotQuestionsTag": 68
+        },
+        {
+          "id": 16799,
+          "name": "Александр",
+          "patronymic": "Александрович",
+          "surname": "Кудрявцев",
+          "gotQuestionsTag": 47
+        },
+        {
+          "id": 20700,
+          "name": "Максим",
+          "patronymic": "Петрович",
+          "surname": "Мерзляков",
+          "gotQuestionsTag": 267
         }
       ]
     }
